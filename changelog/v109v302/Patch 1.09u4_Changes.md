@@ -506,7 +506,7 @@
 
 ### Global. Pathfinding:
 - ß10. Pathfinding: All farms extra geometry removed: now they are easier to place near rocks and other buildings. 
-- ß14. Pathfinding: ForceIdleMSEC: 33 from 67 frames. //rotwk idea. //frames in which a unit stops to "Look" for new targets. //played with 0 frames in beta09, it lead to spiderlings not being able to grab treasure chests
+- ß14. Pathfinding: ForceIdleMSEC: 33 from 67 frames. //rotwk idea. //frames in which a unit stops to "Look" for new targets. //played with 0 frames in beta09
 - ß09. Pathfinding: HordesWaitForHordes: = No from True //rotwk Miraak idea // has the same effect than my Cylindrical geometries
 - ß09. Pathfinding: Removed this 1.09 v3.00 change: all hordes having cylindrical shape, instead of rectangular shape. (implied smoother pathfinding around enemy hordes, but broke formations with left+right click and some units became harder to chase than others. 
 - ß09. Pathfinding: Reverted 1.09 v3.01 cavalry geometry size increment: fixes cavs not being able to chase eachother or being chased by marauders halftrolls when slowed down. //Get ready to revert some goblin buffs here.
