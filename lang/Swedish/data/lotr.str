@@ -187,7 +187,7 @@ CONTROLBAR:ToolTipDominate09v3
 "Requires Level 10 \n Permanently gain control of targeted enemy troops. \n Left click icon, then left click on target units."
 END
 CONTROLBAR:TooltipSummonTomBombadil09v3
-"Summons Tom Bombadil, a mighty fat oldfella with a hat, who likes singing. \n It's told that he's the human personification of Eru, who created Ëa \n Provides +25% Damage and +25% fast earning Experience for nearby allies. \n «Damage BUFF» \n Left click icon then left click on pathable location"
+"Summons Tom Bombadil, a mighty fat oldfella with a hat, who likes singing. \n It's told that he's the human personification of Eru, who created Ëa \n Provides +25% Armor and +25% fast earning Experience for nearby allies. \n «Armor BUFF» \n Left click icon then left click on pathable location"
 END
 CONTROLBAR:Draft09v3
 "D&raft"
@@ -387,7 +387,7 @@ CONTROLBAR:TooltipFarSight09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipElvenWood09v2
-"Creates lush terrain whose center creates a protective shield against Taint Land or Human Wood from the enemy. \n Allied units gain +30% Armor \n and earn Experience 30% faster. \n  «Armor BUFF» \n Enemies suffer +200% Deceleration when crushing. \n Left click icon then left click on target area"
+"Creates lush terrain whose center creates a protective shield against Taint Land or Human Wood from the enemy. \n Allied units gain +35% Armor \n and earn Experience 25% faster. \n  «ElvenWood BUFF» «Overrides Armor LEADERSHIP» \n Enemies suffer +200% Deceleration when crushing. \n Left click icon then left click on target area"
 END
 CONTROLBAR:MenWood09v2
 "Human Wood"
@@ -474,11 +474,11 @@ CONTROLBAR:TooltipRallyingCallDwarven09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipTaint09v2
-"Besmittar ett område \n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \n Vänsterklicka på ikonen, vänsterklicka sedan på målområdet"
+"Besmittar ett område \n Alla bundsförvanter får 35% rustning \n «Armor LEADERSHIP» \n Vänsterklicka på ikonen, vänsterklicka sedan på målområdet"
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipMenWood09v2
-"Creates lush terrain. \n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \n Left click icon then left click on target area"
+"Skapar grönskande terräng. \nAllierade enheter får +35% rustning \nPåverkar inte hjältar  \n «Armor LEADERSHIP»  \n Enemies suffer +200% Deceleration when crushing.\nVänsterklicka på ikonen, vänsterklicka sedan på målområdet"
 END
 //------------------------------------------------------------
 OBJECT:ElvenHeroicStatueDescription09v2
@@ -486,7 +486,7 @@ OBJECT:ElvenHeroicStatueDescription09v2
 END
 //------------------------------------------------------------
 OBJECT:HeroicStatueDescription09v2
-"Allierade nära statyn får \n +30% rustning \n och får erfarenhet 30% snabbare \n «Armor BUFF» \n Höjer kommandopoängstaket med 10"
+"Allierade nära statyn får \n +25% rustning \n och får erfarenhet 25% snabbare \n «Armor BUFF» \n Höjer kommandopoängstaket med 10"
 END
 //------------------------------------------------------------
 OBJECT:DwarvenHeroicStatueDescription09v2
@@ -534,7 +534,7 @@ CONTROLBAR:ToolTipBattleWagonUpgradeBannerCarrier09v2
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipGoblinKingBattleFrenzy09v2
-"Requires Level 4 \n Hordes near the Goblin King gain: \n  +25% Damage, +25% Armor and earn Experience +50% faster. \n Trolls near the Goblin King gain: \n +20 autoheal points, and earn Experience +30% faster. \n ««HighTierHero BUFF» \n Passive ability"
+"Kräver grad 4 \n Allierade nära vättekungen får \n +25% rustning och 25% mer erfarenhet \n Nearby Trolls gain experience 25% faster \n and autoheal +50 health points. \n «Armor BUFF» \n \n Passiv förmåga"
 End
 //------------------------------------------------------------
 CONTROLBAR:TooltipElrondLeadership09v2
@@ -542,7 +542,7 @@ CONTROLBAR:TooltipElrondLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipArwenLeadership09v2
-"Kräver grad 2 \n Cavalry near Arwen gain +30% Armor and earn experience 30% faster. \n «Armor BUFF» \n Passiv förmåga"
+"Kräver grad 2 \n Cavalry near Arwen gain +25% Armor and earn experience 25% faster. \n «Armor BUFF» \n Passiv förmåga"
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirLeadership09v2
@@ -574,7 +574,7 @@ CONTROLBAR:ToolTipTheodenLeadership09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipSarumanLeadership09v2
-"Allies near Saruman gain +30% Armor and earn experience 30% faster. \n «Armor BUFF» \n Passiv förmåga"
+"Allies near Saruman gain +25% Armor and earn experience 25% faster. \n «Armor BUFF» \n Passiv förmåga"
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirGoldenArrow09v2

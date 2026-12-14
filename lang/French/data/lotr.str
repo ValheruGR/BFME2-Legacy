@@ -187,7 +187,7 @@ CONTROLBAR:ToolTipDominate09v3
 "Requiert : niveau 10 \n Prend le contrôle des ennemis ciblés de manière permanente. \n Cliquez gauche sur l'icône puis cliquez gauche sur les ennemis ciblés"
 END
 CONTROLBAR:TooltipSummonTomBombadil09v3
-"Invoque Tom Bombadil, un puissant vieux bonhomme avec un chapeau, qui aime chanter. On dit qu'il est la personnification humaine d'Eru, qui a créé Ëa. \n Les alliés près de Tom Bombadil gagnent +25% damage et gagnent de l'expérience 25% plus rapidement. \n «Damage BUFF» \n Cliquez gauche sur l'icône puis cliquez gauche sur un emplacement praticable"
+"Invoque Tom Bombadil, un puissant vieux bonhomme avec un chapeau, qui aime chanter. On dit qu'il est la personnification humaine d'Eru, qui a créé Ëa. \n Les alliés près de Tom Bombadil gagnent +25% d'armure et gagnent de l'expérience 25% plus rapidement. \n « BUFF d'armure » \n Cliquez gauche sur l'icône puis cliquez gauche sur un emplacement praticable"
 END
 CONTROLBAR:Draft09v3
 "&Résister"
@@ -387,7 +387,7 @@ CONTROLBAR:TooltipFarSight09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipElvenWood09v2
-"Fait pousser une forêt. \nCrée une zone de protection en son centre contre la forêt homme ou la terre soullié. \nLes unités alliées gagnent +30% d'armures, \n et gagnent +30% d'éxpériences plus rapidement. \nLa cavalerie ennemie ralentie 200% fois plus rapidement. \n «Armor BUFF» \nClic gauche sur l'icône puis clic gauche sur la zone cible"
+"Fait pousser une forêt. \nCrée une zone de protection en son centre contre la forêt homme ou la terre soullié. \nLes unités alliées gagnent +35% d'armures, \n et gagnent +25% d'éxpériences plus rapidement. \nLa cavalerie ennemie ralentie 200% fois plus rapidement. \n «ElvenWood BUFF» «Overrides Armor LEADERSHIP» \nClic gauche sur l'icône puis clic gauche sur la zone cible"
 END
 CONTROLBAR:MenWood09v2
 "Forêt Homme"
@@ -475,10 +475,10 @@ CONTROLBAR:TooltipRallyingCallDwarven09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipTaint09v2
-"Souille une zone. \n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \nClic gauche sur l'icône puis clic gauche sur la zone cible.\nNe peut pas s'utiliser avec d'autres bonus."
+"Souille une zone.\nDonne +35% d'armures aux unités alliées.\n «Armor LEADERSHIP» \nClic gauche sur l'icône puis clic gauche sur la zone cible.\nNe peut pas s'utiliser avec d'autres bonus."
 END
 CONTROLBAR:ToolTipMenWood09v2
-"Creates lush terrain. \n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \n Left click icon then left click on target area"
+"Creates lush terrain. \n Allied units gain +35% Armor. \n «Armor LEADERSHIP» \n Enemies suffer +200% Deceleration when crushing.\n Left click icon then left click on target area"
 END
 //------------------------------------------------------------
 OBJECT:ElvenHeroicStatueDescription09v2
@@ -486,7 +486,7 @@ OBJECT:ElvenHeroicStatueDescription09v2
 END
 //------------------------------------------------------------
 OBJECT:HeroicStatueDescription09v2
-"Tout allié à proximité de la statue gagne +30% d'armure et +30% d'expériences gagnées plus rapidement.\n «Armor BUFF» \nAugmente la limite de points commandement de 10 points."
+"Tout allié à proximité de la statue gagne +25% d'armure et +25% d'expériences gagnées plus rapidement.\n «Armor BUFF» \nAugmente la limite de points commandement de 10 points."
 END
 //------------------------------------------------------------
 OBJECT:DwarvenHeroicStatueDescription09v2
@@ -534,7 +534,7 @@ CONTROLBAR:ToolTipBattleWagonUpgradeBannerCarrier09v2
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipGoblinKingBattleFrenzy09v2
-"Requires Level 4 \n Hordes near the Goblin King gain: \n  +25% Damage, +25% Armor and earn Experience +50% faster. \n Trolls near the Goblin King gain: \n +20 autoheal points, and earn Experience +30% faster. \n ««HighTierHero BUFF» \n Passive ability"
+"Requiert : niveau 4 \nLes alliés proches du Roi Gobelin gagnent +25% d'armure et +25% d'expériences gagnées plus rapidement. \n Les troll gagnent +25% d'éxpériences gagnées plus rapidement et se soigne à hauteur de +50 points de vie. \n «Armor BUFF» \n Capacité passive."
 End
 //------------------------------------------------------------
 CONTROLBAR:TooltipElrondLeadership09v2
@@ -542,7 +542,7 @@ CONTROLBAR:TooltipElrondLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipArwenLeadership09v2
-"Requiert : niveau 2\n La cavaleries proches d'Arwen gagnent +30% d'armures et +30% d'expériences gagnées plus rapidement.\n «Armor BUFF» \nCapacité passive."
+"Requiert : niveau 2\n La cavaleries proches d'Arwen gagnent +25% d'armures et +25% d'expériences gagnées plus rapidement.\n «Armor BUFF» \nCapacité passive."
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirLeadership09v2
@@ -550,7 +550,7 @@ CONTROLBAR:ToolTipHaldirLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipInspiringPresence09v2
-"Allies near Tom Bombadil gain: \n +25% Damage, \n and earn Experience +25% faster. \n «Damage BUFF» \n Passive ability"
+"Les alliés proches de Tom Bombadil gagnent \n+25% d'armures et +25% d'expériences gagnées plus rapidement.\n «Armor BUFF» \n Capacité passive."
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipAragornLeadership09v2
@@ -574,7 +574,7 @@ CONTROLBAR:ToolTipTheodenLeadership09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipSarumanLeadership09v2
-"Les alliés proches de Saruman gagnent +30% d'armures et +30% d'éxpériences gagnées plus rapidement.\n «Armor BUFF» \n Capacité passive."
+"Les alliés proches de Saruman gagnent +25% d'armures et +25% d'éxpériences gagnées plus rapidement.\n «Armor BUFF» \n Capacité passive."
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirGoldenArrow09v2

@@ -187,7 +187,7 @@ CONTROLBAR:ToolTipDominate09v3
 "Requires Level 10 \n Permanently gain control of targeted enemy troops. \n Left click icon, then left click on target units."
 END
 CONTROLBAR:TooltipSummonTomBombadil09v3
-"Summons Tom Bombadil, a mighty fat oldfella with a hat, who likes singing. It's told that he's the human personification of Eru, who created Ëa. \n Allies near Tom Bombadil gain +30% Armor and earn experience 30% faster. \n «Damage BUFF» \n Left click icon then left click on pathable location"
+"Summons Tom Bombadil, a mighty fat oldfella with a hat, who likes singing. It's told that he's the human personification of Eru, who created Ëa. \n Allies near Tom Bombadil gain +25% Armor and earn experience 25% faster. \n «Armor BUFF» \n Left click icon then left click on pathable location"
 END
 CONTROLBAR:Draft09v3
 "D&raft"
@@ -386,7 +386,7 @@ CONTROLBAR:TooltipFarSight09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipElvenWood09v2
-"Creëert bosrijk terrein met mooie vogels, koeien, paarden, ... De koeien durven al wel eens kaka te doen dus je moet oppassen waar je loopt.\nAlle bevriende eenheden krijgen +30% pantser, \n en verdienen ervaring 30% sneller \n Vijandige cavalerie vertraagd +200% sneller \n «Armor BUFF» \n Heeft geen effect op helden \n Klik met links op het icoontje en daarna met links op het doelgebied" 
+"Creëert bosrijk terrein met mooie vogels, koeien, paarden, ... De koeien durven al wel eens kaka te doen dus je moet oppassen waar je loopt.\nAlle bevriende eenheden krijgen +35% pantser, \n en verdienen ervaring 25% sneller \n Vijandige cavalerie vertraagd +200% sneller \n «ElvenWood BUFF» «Overrides Armor LEADERSHIP» \n Heeft geen effect op helden \n Klik met links op het icoontje en daarna met links op het doelgebied" 
 END
 CONTROLBAR:MenWood09v2
 "Menselijk bos"
@@ -474,10 +474,10 @@ CONTROLBAR:TooltipRallyingCallDwarven09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipTaint09v2
-"Besmet een deel van het terrein\n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \nKlik met links op het icoontje en daarna met links op het doelgebied"
+"Besmet een deel van het terrein\nAlle bondgenoten krijgen +35% pantser  \n «Armor LEADERSHIP» \nKlik met links op het icoontje en daarna met links op het doelgebied"
 END
 CONTROLBAR:ToolTipMenWood09v2
-"Creates lush terrain. \n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \n Left click icon then left click on target area"
+"Creates lush terrain. \n Allied units gain +35% Armor. \n «Armor LEADERSHIP» \n Enemies suffer +200% Deceleration when crushing.\n Left click icon then left click on target area"
 END
 //------------------------------------------------------------
 OBJECT:ElvenHeroicStatueDescription09v2
@@ -485,7 +485,7 @@ OBJECT:ElvenHeroicStatueDescription09v2
 END
 //------------------------------------------------------------
 OBJECT:HeroicStatueDescription09v2
-"Eenheden in de buurt van het standbeeld\nkrijgen +30% pantser\nen verdienen ervaring 30% sneller \n «Armor BUFF» \n\nVerhoogt de limiet van commandopunten met 10"
+"Eenheden in de buurt van het standbeeld\nkrijgen +25% pantser\nen verdienen ervaring 25% sneller \n «Armor BUFF» \n\nVerhoogt de limiet van commandopunten met 10"
 END
 //------------------------------------------------------------
 OBJECT:DwarvenHeroicStatueDescription09v2
@@ -533,7 +533,7 @@ CONTROLBAR:ToolTipBattleWagonUpgradeBannerCarrier09v2
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipGoblinKingBattleFrenzy09v2
-"Requires Level 4 \n Hordes near the Goblin King gain: \n  +25% Damage, +25% Armor and earn Experience +50% faster. \n Trolls near the Goblin King gain: \n +20 autoheal points, and earn Experience +30% faster. \n ««HighTierHero BUFF» \n Passive ability"
+"Nodig: niveau 4\nBondgenoten in de buurt van de Aardmannen-koning krijgen\n+25% schade en verdienen 25% meer ervaring. \n Nabije trollen krijgen ervaring 25% sneller \n en genezen automatisch +50 gezondheidspunten. \n «Armor BUFF» \n\nPassieve kracht"
 End
 //------------------------------------------------------------
 CONTROLBAR:TooltipElrondLeadership09v2
@@ -541,7 +541,7 @@ CONTROLBAR:TooltipElrondLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipArwenLeadership09v2
-"Nodig: niveau 2\n Cavalerie-eenheden in de buurt van Arwen krijgen \n+30% pantser en verdienen 30% meer ervaring \n «Armor BUFF» \n \nPassieve kracht"
+"Nodig: niveau 2\n Cavalerie-eenheden in de buurt van Arwen krijgen \n+25% pantser en verdienen 25% meer ervaring \n «Armor BUFF» \n \nPassieve kracht"
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirLeadership09v2
@@ -549,7 +549,7 @@ CONTROLBAR:ToolTipHaldirLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipInspiringPresence09v2
-"Allies near Tom Bombadil gain: \n +25% Damage, \n and earn Experience +25% faster. \n «Damage BUFF» \n Passive ability"
+"Bondgenoten in de buurt van Tom Bombadil krijgen \n+25% pantser en verdienen 25% meer ervaring \n «Armor BUFF» \n \nPassieve kracht"
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipAragornLeadership09v2
@@ -573,7 +573,7 @@ CONTROLBAR:ToolTipTheodenLeadership09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipSarumanLeadership09v2
-"Bondgenoten in de buurt van Saruman krijgen \n+30% pantser en verdienen 30% meer ervaring \n «Armor BUFF» \n \nPassieve kracht"
+"Bondgenoten in de buurt van Saruman krijgen \n+25% pantser en verdienen 25% meer ervaring \n «Armor BUFF» \n \nPassieve kracht"
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirGoldenArrow09v2
