@@ -26201,7 +26201,7 @@ APT:SelectColors
 END
 
 RULE:CommandPointFactor
-"Commandpoints and Game Modes"
+"Facteur de points commandement"
 END
 
 RULE:ClanGame
@@ -26281,11 +26281,11 @@ VALUE:NoTimer
 END
 
 VALUE:ThirdX
-"Random Teams"
+"1/3 x"
 END
 
 VALUE:HalfX
-"No Mirrors"
+"1/2 x"
 END
 
 VALUE:1X
@@ -26293,7 +26293,7 @@ VALUE:1X
 END
 
 VALUE:2X
-"2X"
+"2 x"
 END
 
 VALUE:4X
