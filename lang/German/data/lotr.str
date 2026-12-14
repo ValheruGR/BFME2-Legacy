@@ -188,7 +188,7 @@ CONTROLBAR:ToolTipDominate09v3
 "Voraussetzung: Stufe 10 \n Bringe die anvisierten Einheiten dauerhaft unter deine Kontrolle \n Linksklicke auf das Symbol und anschließend auf die gewünschten Einheiten"
 END
 CONTROLBAR:TooltipSummonTomBombadil09v3
-"Rufe Tom Bombadil, einen mächtigen, alten Gesellen mit Hut und Vorliebe zu singen. Es wird erzählt, dass er die menschliche Verkörperung von Eru sei, welcher die Ëa erschuf. Bringt +25% Schaden und +25% schnelleres sammeln von Erfahrung für Einheiten in der Nähe. \n «Damage BUFF» \n Linksklicke auf das Symbol und anschließend auf ein passierbares Gebiet."
+"Rufe Tom Bombadil, einen mächtigen, alten Gesellen mit Hut und Vorliebe zu singen. Es wird erzählt, dass er die menschliche Verkörperung von Eru sei, welcher die Ëa erschuf. Bringt +25% Rüstung und +25% schnelleres sammeln von Erfahrung für Einheiten in der Nähe. \n «Armor BUFF» \n Linksklicke auf das Symbol und anschließend auf ein passierbares Gebiet."
 END
 CONTROLBAR:Draft09v3
 "Hee&rschau"
@@ -388,7 +388,7 @@ CONTROLBAR:TooltipFarSight09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipElvenWood09v2
-"Erschafft reichhaltiges Gelände. \n Verbündete Einheiten erhalten +30 % Rüstung, \n und sammeln 30 % schneller Erfahrung.  \n Die Verzögerungsrate der feindlichen Kavallerie wird um +200 % erhöht. \n  «Armor BUFF» \n Linksklick-Symbol, dann Linksklick auf Zielbereich" 
+"Erschafft reichhaltiges Gelände. \n Verbündete Einheiten erhalten +35 % Rüstung, \n und sammeln 25 % schneller Erfahrung.  \n Die Verzögerungsrate der feindlichen Kavallerie wird um +200 % erhöht. \n  «ElvenWood BUFF» «Overrides Armor LEADERSHIP» \n Linksklick-Symbol, dann Linksklick auf Zielbereich" 
 END
 CONTROLBAR:MenWood09v2
 "Menschenwald"
@@ -473,11 +473,11 @@ CONTROLBAR:TooltipRallyingCallDwarven09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipTaint09v2
-"Verdirbt einen Landstrich \n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \n Linksklicke auf das Symbol und anschließend auf das Zielgebiet"
+"Verdirbt einen Landstrich \n Alle Verbündeten erhalten +35% Rüstung \n «Armor LEADERSHIP» \n Linksklicke auf das Symbol und anschließend auf das Zielgebiet"
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipMenWood09v2
-"Creates lush terrain. \n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \n Left click icon then left click on target area"
+"Creates lush terrain. \n Allied units gain +35% Armor. \n «Armor LEADERSHIP» \n Enemies suffer +200% Deceleration when crushing.\n Left click icon then left click on target area"
 END
 //------------------------------------------------------------
 OBJECT:ElvenHeroicStatueDescription09v2
@@ -485,7 +485,7 @@ OBJECT:ElvenHeroicStatueDescription09v2
 END
 //------------------------------------------------------------
 OBJECT:HeroicStatueDescription09v2
-"Verbündete in der Nähe der Statue \n erhalten +30% Rüstung und sammeln \n 30% schneller Erfahrung \n «Armor BUFF» \n \nErhöht Kommandeurspunkte-Limit um 10 Punkte"
+"Verbündete in der Nähe der Statue \n erhalten +25% Rüstung und sammeln \n 25% schneller Erfahrung \n «Armor BUFF» \n \nErhöht Kommandeurspunkte-Limit um 10 Punkte"
 END
 //------------------------------------------------------------
 OBJECT:DwarvenHeroicStatueDescription09v2
@@ -533,7 +533,7 @@ CONTROLBAR:ToolTipBattleWagonUpgradeBannerCarrier09v2
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipGoblinKingBattleFrenzy09v2
-"Requires Level 4 \n Hordes near the Goblin King gain: \n  +25% Damage, +25% Armor and earn Experience +50% faster. \n Trolls near the Goblin King gain: \n +20 autoheal points, and earn Experience +30% faster. \n ««HighTierHero BUFF» \n Passive ability"
+"Voraussetzung: Stufe 4 \n Verbündete in der Nähe des Helden \n erhalten +25% Rüstung und \n 25% schneller Erfahrung \n Trolle in der Nähe sammeln 25 % schneller Erfahrung \n und heilen automatisch +50 Gesundheitspunkte. \n «Armor BUFF» \n Passive Fähigkeit"
 End
 //------------------------------------------------------------
 CONTROLBAR:TooltipElrondLeadership09v2
@@ -541,7 +541,7 @@ CONTROLBAR:TooltipElrondLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipArwenLeadership09v2
-"Voraussetzung Stufe 2 \n Kavallerie in der Nähe von Arwen erhält +30 % Rüstung und sammelt 30 % schneller Erfahrung. \n «Armor BUFF» \n Passive Fähigkeit"
+"Voraussetzung Stufe 2 \n Kavallerie in der Nähe von Arwen erhält +25 % Rüstung und sammelt 25 % schneller Erfahrung. \n «Armor BUFF» \n Passive Fähigkeit"
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirLeadership09v2
@@ -549,7 +549,7 @@ CONTROLBAR:ToolTipHaldirLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipInspiringPresence09v2
-"Allies near Tom Bombadil gain: \n +25% Damage, \n and earn Experience +25% faster. \n «Damage BUFF» \n Passive ability"
+"Verbündete in Tom Bombadils Nähe verursachen \n erhalten +25% Rüstung und \n sammeln Erfahrung +25% schneller \n «Armor BUFF» \n \n Passive Fähigkeit"
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipAragornLeadership09v2
@@ -573,7 +573,7 @@ CONTROLBAR:ToolTipTheodenLeadership09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipSarumanLeadership09v2
-"Verbündete in der Nähe von Saruman erhalten +30 % Rüstung und sammeln 30 % schneller Erfahrung. \n «Armor BUFF» \n Passive Fähigkeit"
+"Verbündete in der Nähe von Saruman erhalten +25 % Rüstung und sammeln 25 % schneller Erfahrung. \n «Armor BUFF» \n Passive Fähigkeit"
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirGoldenArrow09v2
@@ -26206,7 +26206,7 @@ APT:SelectColors
 END
 
 RULE:CommandPointFactor
-"Commandpoints and Game Modes"
+"Kommandeurspunkte-Faktor"
 END
 
 RULE:ClanGame
@@ -26286,11 +26286,11 @@ VALUE:NoTimer
 END
 
 VALUE:ThirdX
-"Random Teams"
+"1/3X"
 END
 
 VALUE:HalfX
-"No Mirrors"
+"1/2X"
 END
 
 VALUE:1X

@@ -97,10 +97,11 @@
 - ß11. GondorFarm buildtime reduced to 19 seconds from 20 seconds. 
 
 ### Men. Spellbook:
+- ß18. Men wood now cause +200% desaceleration on enemies.
 - ß10. Summon Dunedains spawn area dispersation 320 from 300.
 - ß10. Summon Dunedains reload time 120 from 100.
 - ß13. MenWood radius increased to 260 from 250 (matching ElvenWood). 
-- ß16. MenWood leadership set to Armor Buff, from Armor Leadership. (Means it cant be canceled by basic debuff)
+- ß18. //RemovedThis//- ß16. MenWood leadership set to Armor Buff, from Armor Leadership. (Means it cant be canceled by basic debuff)
 
 
 ---
@@ -163,7 +164,7 @@
 
 ### Elves. Spellbook:
 - ß01. Spellbook flood damage against machines(including Grond) increased to 150% from 100%.
-- ß16. ElvenWood leadership set to Armor Buff from Unique Buff. 
+- ß18. //RemovedThis//- ß16. ElvenWood leadership set to Armor Buff from Unique Buff. 
 
 
 ---
@@ -482,19 +483,19 @@
 
 ## Global:
 ### Global. LeadershipSystem:
-- ß16. Armor Buff (25% armor 25% experience) now provides 30% armor 30% experience. (Men Wood, Elven Wood, Men Statue)
+- ß18. //RemovedThis//- ß16. Armor Buff (25% armor 25% experience) now provides 30% armor 30% experience. (Men Wood, Elven Wood, Men Statue)
 - ß16. Crebain/Bats health increased to 2000 from 1500.
 - ß16. Crebain/Bats armor now takes 150% HERO_RANGED from 200%.
 
 ### Global. Other:
 - ß17. Renamed the version to "Update 4". From now we gonna keep this convention, no more decimals. Just consecutive updates 5,6,7,8,9,11, etc. Renames filenames and ensured patch is read after cheat files.
 - ß14. Commandpoints standarized to 1000 in any map size. 
-- ß15. Added a No Mirror option, which immediatly takes the players back to the lobby.
-- ß15. Added a Random Team option in the game menu.
+- ß18. //RemovedThis//- ß15. Added a No Mirror option, which immediatly takes the players back to the lobby.
+- ß18. //RemovedThis//- ß15. Added a Random Team option in the game menu.
 - ß15. LumberMills can no longer set rally points.
-- ß16. //Could not override it. Don't pick it, idiots//.- ß15. 2X mode no longer provides 2000 maximum commandpoints.
-- ß16. 1/3X mode no longer provides 330 maximum commandpoints.
-- ß16. 1/2X mode no longer provides 500 maximum commandpoints.
+- ß18. //RemovedThis//- ß15. 2X mode no longer provides 2000 maximum commandpoints.
+- ß18. //RemovedThis//- ß16. 1/3X mode no longer provides 330 maximum commandpoints.
+- ß18. //RemovedThis//- ß16. 1/2X mode no longer provides 500 maximum commandpoints.
 - ß07. Signalfire heal respawn percent per second set to 0.35% from 1% (Originally 3%).
 
 ### Global. Units:
@@ -506,7 +507,7 @@
 
 ### Global. Pathfinding:
 - ß10. Pathfinding: All farms extra geometry removed: now they are easier to place near rocks and other buildings. 
-- ß14. Pathfinding: ForceIdleMSEC: 33 from 67 frames. //rotwk idea. //frames in which a unit stops to "Look" for new targets. //played with 0 frames in beta09, it lead to spiderlings not being able to grab treasure chests
+- ß14. Pathfinding: ForceIdleMSEC: 33 from 67 frames. //rotwk idea. //frames in which a unit stops to "Look" for new targets. //played with 0 frames in beta09
 - ß09. Pathfinding: HordesWaitForHordes: = No from True //rotwk Miraak idea // has the same effect than my Cylindrical geometries
 - ß09. Pathfinding: Removed this 1.09 v3.00 change: all hordes having cylindrical shape, instead of rectangular shape. (implied smoother pathfinding around enemy hordes, but broke formations with left+right click and some units became harder to chase than others. 
 - ß09. Pathfinding: Reverted 1.09 v3.01 cavalry geometry size increment: fixes cavs not being able to chase eachother or being chased by marauders halftrolls when slowed down. //Get ready to revert some goblin buffs here.
@@ -530,10 +531,10 @@
 - ß06. Wyrm summoning knockback radius reduced to 50 from 65. 
 - ß06. TomBombadil punch now deals 200% against artillery machines, from 150%. Originally 100%, consider he deals MAGIC and CRUSH dmg.
 - ß06. TomBombadil punch now deals 275% against BattleWagons, from 220%. Originally 100%, consider he deals MAGIC and CRUSH dmg.
-- ß16. TomBombadil leadership set to Damage Buff from Armor Buff.
+- ß18. //RemovedThis//- ß16. TomBombadil leadership set to Damage Buff from Armor Buff.
 - ß16. TomBombadil health reduced to 5500 from 6000.
 - ß13. TaintLand radius increased to 260 from 250 (matching ElvenWood). Shroud Reveal radius now properly matches the actual size (260 from 175).
-- ß16. TaintLand leadership set to Armor Buff, from Armor Leadership. (Means it cant be canceled by basic debuff)
+- ß18. //RemovedThis//- ß16. TaintLand leadership set to Armor Buff, from Armor Leadership. (Means it cant be canceled by basic debuff)
 
 ### Global. Maps:
 - ß14. Umbar: Fixed the zoomo at noones request. lol

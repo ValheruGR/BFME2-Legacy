@@ -187,7 +187,7 @@ CONTROLBAR:ToolTipDominate09v3
 "Требуется 10 уровень. \n Получите постоянный контроль над выбранными войсками противника. \n Щелкните левой кнопкой мыши по значку, затем щелкните левой кнопкой мыши по целевым подразделениям."
 END
 CONTROLBAR:TooltipSummonTomBombadil09v3
-"Призывает Тома Бомбадила, могучего толстого старика в шляпе, который любит петь. \n Говорят, что он — человеческое воплощение Эру, создателя Эа. \n Даёт +25% к броне и +25% к быстрому получению опыта ближайшим союзникам. \n «Damage BUFF». \n Щёлкните левой кнопкой мыши по значку, а затем левой кнопкой мыши по движению."
+"Призывает Тома Бомбадила, могучего толстого старика в шляпе, который любит петь. \n Говорят, что он — человеческое воплощение Эру, создателя Эа. \n Даёт +25% к броне и +25% к быстрому получению опыта ближайшим союзникам. \n «УСИЛЕНИЕ брони». \n Щёлкните левой кнопкой мыши по значку, а затем левой кнопкой мыши по движению."
 END
 CONTROLBAR:Draft09v3
 "Ополчение (&R)"
@@ -387,7 +387,7 @@ CONTROLBAR:TooltipFarSight09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipElvenWood09v2
-"Создаёт пышную местность, центр которой создаёт защитный щит от вражеских «Земли Заражённости» или «Человеческого леса». Союзные отряды получают +30% брони и опыт на 30% быстрее. «Armor BUFF» Враги получают +200% замедления при столкновении. Щёлкните левой кнопкой мыши по значку, затем левой кнопкой мыши по целевой области."
+"Создаёт пышную местность, центр которой создаёт защитный щит от вражеских «Земли Заражённости» или «Человеческого леса». Союзные отряды получают +35% брони и опыт на 25% быстрее. «УСИЛЕНИЕ Эльфийского Леса» «Перекрывает ЛИДЕРСТВО по броне» Враги получают +200% замедления при столкновении. Щёлкните левой кнопкой мыши по значку, затем левой кнопкой мыши по целевой области."
 END
 CONTROLBAR:MenWood09v2
 "Human Wood"
@@ -475,10 +475,10 @@ CONTROLBAR:TooltipRallyingCallDwarven09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipTaint09v2
-"Создание участка оскверненной земли. \n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \n Щелкните на пиктограмме, затем - на участке местности."
+"Создание участка оскверненной земли. \n Все союзники получают +35% брони. \n «Armor LEADERSHIP» \n Щелкните на пиктограмме, затем - на участке местности."
 END
 CONTROLBAR:ToolTipMenWood09v2
-"Creates lush terrain. \n Allied units gain +30% armor and earn experience 30% faster. \n «Armor BUFF» \n Left click icon then left click on target area"
+"Выбранный участок покрывается эльфийским лесом \n +35% к броне союзникам \n «Armor LEADERSHIP» \n Enemies suffer +200% Deceleration when crushing.\n Активируется левой кнопкой мыши"
 END
 //------------------------------------------------------------
 OBJECT:ElvenHeroicStatueDescription09v2
@@ -486,7 +486,7 @@ OBJECT:ElvenHeroicStatueDescription09v2
 END
 //------------------------------------------------------------
 OBJECT:HeroicStatueDescription09v2
-"Союзники рядом со статуей \nполучают +30% брони,\nа их опыт растет на 30% быстрее. \n «Armor BUFF» \nУвеличение лимита очков командования на 10."
+"Союзники рядом со статуей \nполучают +25% брони,\nа их опыт растет на 25% быстрее. \n «Armor BUFF» \nУвеличение лимита очков командования на 10."
 END
 //------------------------------------------------------------
 OBJECT:DwarvenHeroicStatueDescription09v2
@@ -534,7 +534,7 @@ CONTROLBAR:ToolTipBattleWagonUpgradeBannerCarrier09v2
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipGoblinKingBattleFrenzy09v2
-"Requires Level 4 \n Hordes near the Goblin King gain: \n  +25% Damage, +25% Armor and earn Experience +50% faster. \n Trolls near the Goblin King gain: \n +20 autoheal points, and earn Experience +30% faster. \n ««HighTierHero BUFF» \n Passive ability"
+"Требуется уровень 4. \n Союзники рядом с героем получают +25% брони и набирают опыт на 25% быстрее. \n Nearby Trolls gain experience 25% faster  \n and autoheal +50 health points.  \n «Armor BUFF» \n Пассивная способность."
 End
 //------------------------------------------------------------
 CONTROLBAR:TooltipElrondLeadership09v2
@@ -542,7 +542,7 @@ CONTROLBAR:TooltipElrondLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipArwenLeadership09v2
-"Требуется уровень 2. \n Кавалерия рядом с Арвен Гейн +30% брони и набирают опыт на 30% быстрее. \n «Armor BUFF» \n Пассивная способность."
+"Требуется уровень 2. \n Кавалерия рядом с Арвен Гейн +25% брони и набирают опыт на 25% быстрее. \n «Armor BUFF» \n Пассивная способность."
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirLeadership09v2
@@ -550,7 +550,7 @@ CONTROLBAR:ToolTipHaldirLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipInspiringPresence09v2
-"Войска рядом с Бомбадилом получают \n +25% Damage, \n и набирают опыт на 25% быстрее \n «Damage BUFF» \n Пассивная способность"
+"Войска рядом с Бомбадилом получают \n +25% брони, \n и набирают опыт на 25% быстрее \n «Armor BUFF» \n Пассивная способность"
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipAragornLeadership09v2
@@ -574,7 +574,7 @@ CONTROLBAR:ToolTipTheodenLeadership09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipSarumanLeadership09v2
-"Союзные войска рядом с Саруманом получают +30% брони и набирают опыт на 30% быстрее. \n «Armor BUFF» \n Пассивная способность."
+"Союзные войска рядом с Саруманом получают +25% брони и набирают опыт на 25% быстрее. \n «Armor BUFF» \n Пассивная способность."
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirGoldenArrow09v2
@@ -26204,7 +26204,7 @@ APT:SelectColors
 END
 
 RULE:CommandPointFactor
-"Commandpoints and Game Modes"
+"Коэффициент ОК"
 END
 
 RULE:ClanGame
@@ -26284,11 +26284,11 @@ VALUE:NoTimer
 END
 
 VALUE:ThirdX
-"Random Teams"
+"1/3X"
 END
 
 VALUE:HalfX
-"No Mirrors"
+"1/2X"
 END
 
 VALUE:1X

@@ -18,7 +18,7 @@
 
 //------------------------------------------------------------
 SCRIPT:NoMirrorAllowed
-"This is a mirror match. In 1 second you will be thrown back to the lobby. Bye"
+"Esta es una partida espejo. En un segundo la partida terminada y serás arrojado de vuelta a la sala de espera"
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipPurchaseUpgradeDwarvenSiegeHammer09v302
@@ -187,7 +187,7 @@ CONTROLBAR:ToolTipDominate09v3
 "Requisito: Nivel 10. \n Toma control temporal de los enemigos apuntados de forma permanent. \n Haz clic con el botón izquierdo sobre el icono y, a continuación, sobre los enemigos apuntados."
 END
 CONTROLBAR:TooltipSummonTomBombadil09v3
-"Convoca a Tom Bombadil, un poderoso gordito con sombrero que le gusta cantar. Se dice que es la personificación humana de Eru, creador del Ëa. \n Las unidades aliadas cercanas a Tom ganan +25% Damage y consiguen experiencia 25% más rápido.  \n «Damage BUFF» \n Haz clic con el botón izquierdo y, a continuación, clic con el botón izquierdo sobre el lugar donde quieras que aparezca."
+"Convoca a Tom Bombadil, un poderoso gordito con sombrero que le gusta cantar. Se dice que es la personificación humana de Eru, creador del Ëa. \n Las unidades aliadas cercanas a Tom ganan +25% Armadura y consiguen experiencia 25% más rápido.  \n «Armor BUFF» \n Haz clic con el botón izquierdo y, a continuación, clic con el botón izquierdo sobre el lugar donde quieras que aparezca."
 END
 CONTROLBAR:Draft09v3
 "Levas (&R)"
@@ -386,7 +386,7 @@ CONTROLBAR:TooltipFarSight09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipElvenWood09v2
-"Crea una zona frondosa cuyo centro crea un escudo protector contra los conjuros Tierra Mancillada y Bosque Humano del enemigo. \n Las unidades aliadas reciben +30% a la armadura, consiguen experiencia un 30% más rápido y ven incrementada su capacidad de desacelerar el pisoteo de la caballeria enemiga en un +200%. \n  «Armor BUFF» \nHaz clic con el botón izquierdo y clic con el botón izquierdo sobre el objetivo."
+"Crea una zona frondosa cuyo centro crea un escudo protector contra los conjuros Tierra Mancillada y Bosque Humano del enemigo. \n Las unidades aliadas reciben +35% a la armadura, consiguen experiencia un 25% más rápido y ven incrementada su capacidad de desacelerar el pisoteo de la caballeria enemiga en un +200%. \n  «ElvenWood BUFF» «Overrides Armor LEADERSHIP» \nHaz clic con el botón izquierdo y clic con el botón izquierdo sobre el objetivo."
 END
 CONTROLBAR:MenWood09v2
 "Bosque humano"
@@ -474,10 +474,10 @@ CONTROLBAR:TooltipRallyingCallDwarven09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipTaint09v2
-"Mancilla una zona.\n Las unidades aliadas reciben +30% a la armadura \n y ganan experiencia 30% más rápido. \n «Armor BUFF» \nHaz clic con el botón izquierdo sobre el icono y, a continuación, sobre el objetivo."
+"Mancilla una zona.\nLas unidades aliadas reciben +35% a la armadura.\n «Armor LEADERSHIP» \nHaz clic con el botón izquierdo sobre el icono y, a continuación, sobre el objetivo."
 END
 CONTROLBAR:ToolTipMenWood09v2
-"Crea una zona frondosa.\n Las unidades aliadas reciben +30% a la armadura \n y ganan experiencia 30% más rápido. \n «Armor BUFF» \nHaz clic con el botón izquierdo y clic con el botón izquierdo sobre el objetivo."
+"Crea una zona frondosa.\n Las unidades aliadas reciben +35% a la armadura. \n «Armor LEADERSHIP»  \n Los enemigos sufren +200% desaceleración al atropellar.\nHaz clic con el botón izquierdo y clic con el botón izquierdo sobre el objetivo."
 END
 //------------------------------------------------------------
 OBJECT:ElvenHeroicStatueDescription09v2
@@ -485,7 +485,7 @@ OBJECT:ElvenHeroicStatueDescription09v2
 END
 //------------------------------------------------------------
 OBJECT:HeroicStatueDescription09v2
-"Los aliados cercanos a la estatua ganan \n +30% a la armadura \n y consiguen experiencia un 30% más rápido. \n «Armor BUFF» \n Aumenta en 10 el límite de puntos de mando."
+"Los aliados cercanos a la estatua ganan \n +25% a la armadura \n y consiguen experiencia un 25% más rápido. \n «Armor BUFF» \n Aumenta en 10 el límite de puntos de mando."
 END
 //------------------------------------------------------------
 OBJECT:DwarvenHeroicStatueDescription09v2
@@ -533,7 +533,7 @@ CONTROLBAR:ToolTipBattleWagonUpgradeBannerCarrier09v2
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipGoblinKingBattleFrenzy09v2
-"Requisito: Nivel 4. \n Los aliados cercanos ganan \n +25% al daño, +25% a la armadura\n y ganan experiencia 50% más rápido. \n Los trolls cercanos ganan experience 30% más rápido\ny +20 puntos de autocuración. \n «Armor BUFF»  \n Capacidad pasiva."
+"Requisito: Nivel 4. \n Los aliados cercanos ganan \n +25% a la armadura y 25% más de experiencia. \n Los trolls cercanos ganan experience 25% más rápido. \n «Armor BUFF»  \n Capacidad pasiva."
 End
 //------------------------------------------------------------
 CONTROLBAR:TooltipElrondLeadership09v2
@@ -541,7 +541,7 @@ CONTROLBAR:TooltipElrondLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipArwenLeadership09v2
-"Requisito: Nivel 2. \n La caballería cercana a Arwen gana +30% a la armadura \n y consigue experiencia un 30% más rápido. \n «Armor BUFF» \n Capacidad pasiva."
+"Requisito: Nivel 2. \n La caballería cercana a Arwen gana +25% a la armadura \n y consigue experiencia un 25% más rápido. \n «Armor BUFF» \n Capacidad pasiva."
 End
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirLeadership09v2
@@ -549,7 +549,7 @@ CONTROLBAR:ToolTipHaldirLeadership09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipInspiringPresence09v2
-"Los aliados cercanos a Tom Bombadil ganan \n +25% al daño y consiguen experiencia un 25% más rápido. \n «Damage BUFF» \n Capacidad pasiva."
+"Los aliados cercanos a Tom Bombadil ganan \n +25% a la armadura y consiguen experiencia un 25% más rápido. \n «Armor BUFF» \n Capacidad pasiva."
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipAragornLeadership09v2
@@ -573,7 +573,7 @@ CONTROLBAR:ToolTipTheodenLeadership09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipSarumanLeadership09v2
-"Los aliados cercanos a Saruman ganan +30% a la armadura \n y consiguen experiencia un 30% más rápido. \n «Armor BUFF» \n Capacidad pasiva."
+"Los aliados cercanos a Saruman ganan +25% a la armadura \n y consiguen experiencia un 25% más rápido. \n «Armor BUFF» \n Capacidad pasiva."
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipHaldirGoldenArrow09v2
@@ -26210,7 +26210,7 @@ APT:SelectColors
 END
 
 RULE:CommandPointFactor
-"Commandpoints and Game Modes"
+"Factor de puntos de mando"
 END
 
 RULE:ClanGame
@@ -26290,11 +26290,11 @@ VALUE:NoTimer
 END
 
 VALUE:ThirdX
-"Random Teams"
+"1/3X"
 END
 
 VALUE:HalfX
-"No Mirrors"
+"1/2X"
 END
 
 VALUE:1X
