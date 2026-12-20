@@ -272,6 +272,7 @@
 - ß09. Saruman SpeechCrasft train allies experience reduced to 75 from 100. (originally 50)
 - ß09. Saruman LightningStorm reload time increased to 290 seconds from 245. Now it's a seriously dangerous ability... with its unit tracking...
 - ß11. Saruman experience required between levels 7,8,9 increased to 1230/1630/2030 from 1150/1400/1900. Total experience required till level 10 remains same.
+- ß19. Saruman wizard blast hero resist probability reduced to 45%, 30% and 15% at Saruman's level 1, level 4, and level 7. From 75%, 65% and 55% respectively.
 #### Heroes. Sharku:
 - ß01. Sharku respawn time increased to 50 from 45.
 #### Heroes. Wormtonge:
@@ -525,6 +526,11 @@
 - ß12. Earthquake shroud reveal area increased to 300 from 200.
 - ß01. Hobbit heroes(Frodo Sam Merry Pippin) health reduced to 600 from 650.
 - ß01. MordorBalrog damage against fortress increased to 10% from 9%.
+- ß19. Balrog Whip damage bonuses against flyers have been normalized and distributed proportionally between Flame and Siege damage. Eagles, Fellbeasts, Witch-king and Drogoth retain their previous damage intake.
+- ß19. Balrog Whip damage against Witch-king has been slightly reduced, from 64.18% to 57% of his health.
+- ß19. Balrog Whip damage against Drogoth has been slightly reduced, from 50.83% to 47% of his health.
+
+
 - ß01. Wildmen damage against farms reduced to 100% from 110%.
 - ß09. SummonedDragon locomotor locomotor reworked with the intention to make it more organic looking.
 - ß01. Wyrm can now use the attack move command.
