@@ -17,6 +17,10 @@
 
 
 //------------------------------------------------------------
+TOOLTIP:GoblinKingSkullTotemDesc09u4
+"Reveals the nearby shroud and detects stealth. \n Hordes near the totem gain: \n +35% Armor, and earn Experience +25% faster. \n «Armor LEADERSHIP» \n Left click icon then left click on target area"
+END
+//------------------------------------------------------------
 SCRIPT:NoMirrorAllowed
 "Esta es una partida espejo. En un segundo la partida terminada y serás arrojado de vuelta a la sala de espera"
 END
@@ -601,7 +605,7 @@ CONTROLBAR:TooltipEnshroudingMist09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipToggleGFighterLineToBlockFormation09v2
-"Para activar este equipo, investiga la mejora portaestandartes en el cuartel. \n +25% a armadura, -30% a velocidad, \n +33% extra resistencia contra flechas. \n Pierde -5% daño."
+"Para activar este equipo, investiga la mejora portaestandartes en el cuartel. \n +25% a armadura, -30% a velocidad, \n +20% extra resistencia contra flechas. \n Pierde -5% daño."
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipToggleGFighterLineToBlockFormation09v2

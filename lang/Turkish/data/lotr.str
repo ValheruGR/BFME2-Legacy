@@ -17,6 +17,10 @@
 
 
 //------------------------------------------------------------
+TOOLTIP:GoblinKingSkullTotemDesc09u4
+"Reveals the nearby shroud and detects stealth. \n Hordes near the totem gain: \n +35% Armor, and earn Experience +25% faster. \n «Armor LEADERSHIP» \n Left click icon then left click on target area"
+END
+//------------------------------------------------------------
 SCRIPT:NoMirrorAllowed
 "This is a mirror match. In 1 second you will be thrown back to the lobby. Bye"
 END
@@ -602,7 +606,7 @@ CONTROLBAR:TooltipEnshroudingMist09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipToggleGFighterLineToBlockFormation09v2
-"Bu ekipmaný etkinleþtirmek için Kýþlada Sancak Taþýyýcý yükseltmesini araþtýrýn. \n +%25 Zýrh, -%30 Hýz ve +%33 ekstra ok direnci. \n -%5 Hasar Kaybeder."
+"Bu ekipmaný etkinleþtirmek için Kýþlada Sancak Taþýyýcý yükseltmesini araþtýrýn. \n +%25 Zýrh, -%30 Hýz ve +%20 ekstra ok direnci. \n -%5 Hasar Kaybeder."
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipToggleGFighterLineToBlockFormation09v2
@@ -49176,7 +49180,7 @@ END
 // Witchking
 
 CONTROLBAR:ScreechWitchKing
-"Çýðlýk [&V]"
+"Çýðlýk [&C]"
 END
 
 CONTROLBAR:HourOfTheWitchKing

@@ -94,7 +94,8 @@
 - ß01. GondorArcheryRange level 2 upgrade now cost 350 from 500.
 - ß01. GondorArcheryRange health at lvl1/lvl2/lvl3 now 3500/4750/6000 from 3500/5300/6800.
 - ß01. GondorWell build time increased to 30 seconds from 25.
-- ß11. GondorFarm buildtime reduced to 19 seconds from 20 seconds. 
+- ß19. GondorFarm buildtime reduced to 17 seconds from 20 seconds.  //played with 19 seconds since beta11
+- ß19. GondorFarm health reduced to 1900 from 2000.
 
 ### Men. Spellbook:
 - ß18. Men wood now cause +200% desaceleration on enemies.
@@ -144,6 +145,9 @@
 - ß03. Arwen experience required lvl2 to 4 decreased to 40/110/180 from 60/120/180. //played with 50/100/150 in beta1
 - ß03. Arwen damage gains set to tier x05 from x06.
 - ß10. Arwen Mounted attack moving animation removed: now uses the default attack animation.
+- ß19. Arwen flood now deals 200% against Swordmen, not pikes (from 100% against general infantry, and 150% against orcs/goblin fighters).
+- ß19. Arwen flood now deals 75% against Archer from 50%.
+- ß19. Arwen flood now deals 100% against Balrog from 120%. (basicaly causes the same damage as a normal hit and a bit more). Remember flood causes SPECIALIST damage, and balrog is almost immune to it.
 #### Heroes. Elrond:
 - ß10. Elrond attack moving animation removed: now uses the default attack animation.
 - ß10. Elrond elven grace: radius reduced to 170 from 200.
@@ -153,13 +157,13 @@
 - ß01. Legolas respawn time increased to 60 from 55. (Originally 65)
 - ß10. Legolas bow damage penalty against Isengard Heroes removed. Set to 100% from 90%.
 #### Heroes. Thranduil:
-- ß06. Thranduil deadeye magic damage against Artillery increased to 75% from 35%.
-- ß06. Thranduil thorn of vengance shockwave height reduced. (looks a bit ridiculous given the trajectory)
+- ß06. Thranduil DeadEye MAGIC damage against Artillery increased to 75% from 35%.
+- ß06. Thranduil ThornOfVengance shockwave height reduced. (looks a bit ridiculous given the trajectory)
 #### Heroes. Glorfindel:
-- ß06. Glorfindel BladeOfPurity unpack time reduced to 800ms from 1000ms. (same than Aragorn blademaster)
+- ß06. Glorfindel BladeOfPurity unpack time reduced to 800ms from 1000ms. (same as Aragorn blademaster)
 
 ### Elves. Structures:
-- ß01. Elven galadriel mirror build time increased to 30 seconds from 25.
+- ß01. GaladrielMirror build time increased to 30 seconds from 25.
 - ß10. ElvenBarrack level 2 upgrade cost increased to 650 from 600.
 
 ### Elves. Spellbook:
@@ -177,7 +181,7 @@
 - ß16. AxeThrower horde speed increased to 42 from 37. (phalanx is 45). Played with 41 since ß05.
 - ß10. AxeThrower: Shroud reveal set to 520 from 400.
 - ß10. AxeThrower attack animation duration increased to match real reload time. // so you can tell when its worth cancel the attack to move.
-- ß12. AxeThrower crush revenge set to 20 SLASH damage from 5 PIERCE. //means they crush-revenge on cavalry like a swordmen, instead of like an archer. except that a normal swordmen crushrevenges 40 SLASH, or 20 in the case of orcs.
+- ß12. AxeThrower crush revenge set to 20 SLASH damage from 5 PIERCE. //means they crush-revenge on cavalry like a swordmen, instead of like an archer. except that a normal swordmen crush-revenges 40 SLASH, or 20 in the case of orcs.
 - ß14. AxeThrower +35% vs creeps. (wargs, goblins, wights, drakes, warg sentries)
 - ß05. MenOfDale bonus against monsters no longer affect heroes nor flyers. (implies damage against witchking and flyers 100% from 115%).
 - ß10. MenOfDale Horde: Shroud reveal set to 540 from 500.
@@ -185,6 +189,7 @@
 #### Units. Cavalry:
 - ß08. //RemovedThis//- ß05. DwarvenBattleWagon can now be metaimpacted: troll with tree will slightly push them down but the stuning time is just 100ms 
 - ß08. DwarvenBattleWagon armor now takes 24% SLASH/URUk from 20%. Get heavyarmor if u wanna tank swords.
+
 #### Units. Machines:
 - ß14. DwarvenCatapult Oil Barrel minimun range increased to 650 from 585.
 
@@ -197,6 +202,8 @@
 ### Dwarves. Structures:
 - ß01. DwarvenMineshaft health reduced to 2500 from 2600.
 - ß01. DwarvenMineshaft entry/exit points are now closer to the door. (faster evacuate/enter, less marging for idiot noobs to command and get them stuck themselves.)
+- ß19. DwarvenMineshaft entry/exit units gain 300% speed while entering/exiting.
+- ß19. DwarvenMineshaft build time reduced to 19 seconds from 20.
 - ß01. DwarvenHearth build time increased to 30 seconds from 25.
 - ß01. DwarvenFortress catapult buildcost reduced to 650 from 700.
 - ß10. DwarvenMightyCatapult (Fortress and Citadel): turn rotation time reduced to 5000ms from 10000ms.
@@ -211,7 +218,7 @@
 - ß12. //RemovedThis//- ß11. DwarvenUndermine summoning damage radius set to 100. //played with radius75 in beta10
 - ß12. DwarvenUndermine cast now slows downs the units in the cast area for 3 seconds, then a explosion occurs with FX, spawning the actual undermine. //Played with 2 seconds since beta10, it was pretty impossible to dodge given the slow down.
 - ß12. DwarvenUndermine can now be summoned slightly closer to enemy fortress. Min distance set to 550 from 600.
-- ß12. DwarvenUndermine max/min damage set to 460/125, from 230/125.
+- ß19. DwarvenUndermine max/min damage set to 460/125, from 230/125. //played with 460/125 since beta2
 - ß12. DwarvenUndermine weapon radius reduced to 160 from 200.
 - ß12. DwarvenUndermine shockwave metaimpact height reduced to 50 from 75.
 - ß12. DwarvenUndermine damage type set to SIEGE, from SPECIALIST in order to represent more acurately such a explotion. 
@@ -235,6 +242,7 @@
 - ß16. WargRider experience required to level up to 3 increased to 180 from 145. (matching good cav)
 - ß16. WargRider experience required to level up to 5 increased to 390 from 320. (matching good cav)
 - ß16. WargRider experience required to level up to 10 increased to 770 from 600. (matching good cav)
+- ß19. WargRider now take 120%/60% SIEGE damage, from 100%/50%.
 
 ### Units. Berserker:
 - ß01. Berserker radius of damage is no longer penaltied to 15 against dwarven infantry. Now cause damage in 20 radius. (Originally 15 against everything)
@@ -272,6 +280,8 @@
 - ß09. Saruman SpeechCrasft train allies experience reduced to 75 from 100. (originally 50)
 - ß09. Saruman LightningStorm reload time increased to 290 seconds from 245. Now it's a seriously dangerous ability... with its unit tracking...
 - ß11. Saruman experience required between levels 7,8,9 increased to 1230/1630/2030 from 1150/1400/1900. Total experience required till level 10 remains same.
+- ß19. Saruman wizard blast hero resist probability reduced to 45%, 30% and 15% at Saruman's level 1, level 4, and level 7. From 75%, 65% and 55% respectively.
+- ß19. Saruman buildtime increased to 65 from 60.
 #### Heroes. Sharku:
 - ß01. Sharku respawn time increased to 50 from 45.
 #### Heroes. Wormtonge:
@@ -350,7 +360,7 @@
 - ß01. MouthOfSauron doubt cast delay now 600ms from 900ms.
 - ß01. MouthOfSauron doubt radius increased to 150 from 140.
 - ß01. MouthOfSauron doubt speed reduction improved to -8% speed from -5%.
-- ß01. MouthOfSauron EvilEye base damage increased to 1750 from 1440. //played with 1600 with lau
+- ß01. MouthOfSauron EvilEye base damage increased to 1750 from 1440.
 - ß01. MouthOfSauron EvilEye now deals 135% against general heroes, from 115%.
 - ß11. MouthOfSauron EvilEye now deals 280% against MordorWitchKing on foot, from 115%.
 - ß01. MouthOfSauron EvilEye now deals 150% against Elrond, Aragorn, Gimli, from 130%.
@@ -360,15 +370,18 @@
 - ß04. Fellbeast armor now takes 65% HERO_RANGED, from 80%.
 - ß04. Fellbeast armor now takes 80% STRUCTURAL, from 100%.
 #### Heroes. WitchKing:
-- ß01. WitchKing morgul blade start ability range increased to 25 from 15. //just like sharku man eater.
+- ß01. WitchKing MorgulBlade start ability range increased to 25 from 15. //just like sharku man eater.
 - ß10. //RemovedThis//. - ß04. WitchKing war mace knockback radius slightly reduced to physically match the damage in area. (knockback should always be slightly smaller than damage radius). 
 - ß10. WitchKing war mace first radius improvement moved to level 4, from 5.
-- ß10. WitchKing war Screech ability moved to level 5, from 4.
+- ß10. WitchKing Screech ability moved to level 5, from 4.
 - ß10. WitchKing war mace radius at level 1/4/8 set to 37/41/45, from 35/40/40.
+- ß19. WitchKing Screech ability hotkey changed to &C, WitchKing MorgulBlade hotkey standarized to &V, Hour of the WitchKing to &B.
 
 ### Mordor. Structures:
 - ß01. Mordor HeavyArmor technology build cost now 800 from 1000.
 - ß01. Mordor Fortress catapult build cost increase to 750 from 650.
+- ß19. Barricade expansion health reduced to 1500 from 1600. 
+- ß19. Barricade expansion can now target specific units.
 
 ### Mordor. Spellbooks:
 - ß01. MordorRainOfFire minimum outer damage increased to 1600 from 1450. (Originally 200)
@@ -392,7 +405,7 @@
 - ß01. HalftrollMarauder splash damage now deal 75% from 55% against Isengard Warg Riders.
 - ß01. HalftrollMarauder damage against battlewagons increased to 85% from 75%.
 - ß01. HalftrollMarauder banner carrier hp increased to 360 from 240. (Originally 120)
-- ß01. HalftrollMarauder unupgraded/upgraded armor against pikes noww 120%/60% from 130%/65%. (Originally 175%/130%)
+- ß01. HalftrollMarauder unupgraded/upgraded armor against SPECIALIST improved to 120%/60% from 130%/65%. (Originally 175%/130%)
 - ß07. //RemovedThis// - ß05. HalftrollMarauder preattackdelay reduced to 500ms from 600ms. Animation randomly speeded up between 1x and 1.5x.
 - ß07. HalftrollMarauder horde: attack ranks to release 2 from 1. (retarded shit)
 - ß10. HalftrollMarauder Horde: Shroud reveal set to 400 from 300.
@@ -405,6 +418,7 @@
 - ß16. SpiderRider experience required to level up to 10 increased to 770 from 700. (matching good cav)
 #### Units. Spiderling:
 - ß10. GoblinSpiderling damage against GoblinMineShaft increased to 60% from 50%.
+- ß19. GoblinSpiderling armor now takes 120% SIEGE from 100%.
 - ß12. //RemovedThis// - ß10. GoblinSpiderling damage against Mallorn increased to 80% from 75%.
 
 #### Units. Monsters:
@@ -429,6 +443,7 @@
 #### Heroes. Gorkil:
 - ß01. GoblinKing totem cast minimum range increased to 500 from 200.
 - ß01. GoblinKing totem size scaled to x1.5 to make it more visible.
+- ß19. GoblinKing totem health increased to 300 from 200.
 - ß01. GoblinKing health restored to 2200 from 2400.
 - ß13. GoblinKing experience required for levels 5 to 10 decreased. Total experience required for level 10 now 1550 from 1900. //played with reductions only between levels 7 and 10 since beta1
 - ß01. GoblinKing level 10 Call from the Deep now summons 2 fire drakes instead of 3.
@@ -438,7 +453,7 @@
 - ß01. GoblinKing Scorpion now uses the ResilientHeroArmorMounted armor (used by MountedGandalf, MoS, DainPig, ThrandElk, etc)
 - ß09. GoblinKing Scorpion crush revenge damage taken now 88.8% from 77.7%. //played with 100% since beta01
 - ß01. GoblinKing Scorpion crush knockback reduced (he now crushes them like shelob, instead of trampling like a heavy charger horse)
-- ß03. GoblinKing Scorpion can now walk backward (like battlewagons).
+- ß09. //RemovedThis// - ß03. GoblinKing Scorpion can now walk backward (like battlewagons).
 - ß03. GoblinKing shock standing time set to 2600ms from 3382 (the time he takes to wake up from the floor when knockbck)
 - ß09. GoblinKing Scorpion locomotor reworked with the intention to make it more organic looking. //removed the backward movement
 - ß14. GoblinKing stinger is now castable only on heroes and monsters (because it's annoying to waste it on infantry)
@@ -456,22 +471,23 @@
 - ß01. Shelob PoisonedStinger start ability range increased to 25 from 15. //just like sharku man eater.
 - ß01. Shelob PoisonedStinger paralyze duration reduced to 5500 from 6000 ms. //Slow down remains being 15 secs.
 - ß01. Shelob PoisonedStinger reload time now 90 secs from 80.
-- ß03. Shelob locomotor: turntime reduced to 1500ms from 2000ms. Aceleration and braking softened to avoid glitchy turns.
-- ß09. Shelob locomotor locomotor reworked with the intention to make it more organic looking.
+- ß09. //RemovedThis//- - ß03. Shelob locomotor: turntime reduced to 1500ms from 2000ms. Aceleration and braking softened to avoid glitchy turns.
+- ß09. Shelob locomotor locomotor reworked completly with the intention to make it more organic looking.
 - ß14. Shelob stinger is now castable only on heroes and monsters (because it's annoying to waste it on infantry)
 
 #### Heroes. Drogoth
 - ß06. Drogoth wingblast can now knockback 3k heroes again, from being removed at the end of 1.09v3.01. But now each blast has only 40% chances of knockback a heroe in the area.
-- ß06. Drogoth wingblast provides 50% armor while using it. (recommended to combine it with defensive stance for obvious reasons).
+- ß19. Drogoth wingblast provides 75% armor while using it. //played with 50% since beta06
 - ß06. Drogoth wingblast weapon reworked. Each wing flap damage set to 40, with a taperoff of 40%. (Max dmg 40, min 16) from a max damage of 15 and a min of 5.
 - ß06. Drogoth wingblast radius now properly matches damage-shockwave and cast radial cursor.
 - ß06. Drogoth armor now takes 38% PIERCE from 40%.
 - ß06. Drogoth wingblast reload time increased to 135 seconds from 120. (Preparing for Drogoth lame soon...)
-- ß07. Drogoth wingblast start ability unpack time decreased to 1000ms from 2000ms.
+- ß19. Drogoth wingblast start ability unpack time decreased to 500ms from 2000ms. //played with 1000ms since beta07
 
 
 ### Goblins. Structures: 
 - ß01. Goblin Mineshaft entry/exit points are now closer to the door. (faster evacuate/enter, less marging for idiot noobs to command and get them stuck themselves.)
+- ß19. Goblin Mineshaft entry/exit units gain 300% speed while entering/exiting.
 - ß01. Goblin Fissure health at lvl1/2/3 now 2000/3500/7500 from 1800/3500/7500
 
 ### Goblins. Spellbook:
@@ -497,6 +513,7 @@
 - ß18. //RemovedThis//- ß16. 1/3X mode no longer provides 330 maximum commandpoints.
 - ß18. //RemovedThis//- ß16. 1/2X mode no longer provides 500 maximum commandpoints.
 - ß07. Signalfire heal respawn percent per second set to 0.35% from 1% (Originally 3%).
+- ß19. Added ranged damage tooltips for barricades and tower expansions.
 
 ### Global. Units:
 - ß12. Battering rams can now level up! Damage and health gains to +3% percent per level.
@@ -504,6 +521,7 @@
 - ß05. Artillery and batering rams armor now take 55% SPECIALIST from 40%.
 - ß09. Artillery armor now take 60% CRUSH from 40%.
 - ß09. Artillery armor now take 125% SIEGE from 105%..
+- ß05. Batering rams armor now take 105% SIEGE from 60%.
 
 ### Global. Pathfinding:
 - ß10. Pathfinding: All farms extra geometry removed: now they are easier to place near rocks and other buildings. 
@@ -513,20 +531,25 @@
 - ß09. Pathfinding: Reverted 1.09 v3.01 cavalry geometry size increment: fixes cavs not being able to chase eachother or being chased by marauders halftrolls when slowed down. //Get ready to revert some goblin buffs here.
 - ß09. Pathfinding: Hordes of 20 units (orcs, goblins) has now been slightly reshaped in order to be chaseable by any other swordmen in the game.
 - ß10. Pathfinding: NormalHorseHordeMemberLocomotor aceleration/braking set to 1500/1000 from 800/1500. Fixes units like Blackrider not being able to chase units in movement, yet also affects individual horde members aswell.
-- ß10. Pathfinding: Reviewered the shroud reveal range of every horde on the game: enforced this rule: all archers shroud reveal is +150 range than their actual attack weapon. Cavalry is 400. And swordmen are 300-400.
-- ß05. Batering rams armor now take 105% SIEGE from 60%.
+- ß10. Pathfinding: Reviewd the shroud reveal range of every horde on the game: enforced this rule: all archers shroud reveal is +150 range than their actual attack weapon. Cavalry is 400. And swordmen are 300-400.
 
 ### Global. Monsters:
-- ß02. All troll creatures attack damage no longer radiate from them, now begins in the attacked area directly. Affects MountainTrolls, CaveTrolls, AttackTrolls, DrummerTrolls.
+- ß02. All troll creatures attack damage no longer radiate from them, now begins in the attacked area directly. Affects MountainTrolls, CaveTrolls, AttackTrolls, DrummerTrolls. Fixes "invisible damage": if they hit anything, it will damage the target.
 
 ### Global. Spellbook:
 - ß01. Earthquake damage in general increased in the outer area, and increased particulary more against fortress.
-- ß01. Earthquake damage against machinse increased to 35% from 10%.
+- ß01. Earthquake damage against machines increased to 35% from 10%.
 - ß12. Earthquake shroud reveal area increased to 300 from 200.
 - ß01. Hobbit heroes(Frodo Sam Merry Pippin) health reduced to 600 from 650.
 - ß01. MordorBalrog damage against fortress increased to 10% from 9%.
+- ß19. Balrog Whip damage bonuses against flyers have been normalized and distributed proportionally between Flame and Siege damage. Eagles, Fellbeasts, Witch-king and Drogoth retain their previous damage intake.
+- ß19. Balrog Whip damage against Witch-king has been slightly reduced, from 64.18% to 57% of his health.
+- ß19. Balrog Whip damage against Drogoth has been slightly reduced, from 50.83% to 47% of his health.
+- ß19. Balrog armor now takes 3% SPECIALIST damage, from 1%.
+
+
 - ß01. Wildmen damage against farms reduced to 100% from 110%.
-- ß09. SummonedDragon locomotor locomotor reworked with the intention to make it more organic looking.
+- ß09. SummonedDragon locomotor reworked with the intention to make it more organic looking.
 - ß01. Wyrm can now use the attack move command.
 - ß06. Wyrm summoning knockback radius reduced to 50 from 65. 
 - ß06. TomBombadil punch now deals 200% against artillery machines, from 150%. Originally 100%, consider he deals MAGIC and CRUSH dmg.
