@@ -17,6 +17,10 @@
 
 
 //------------------------------------------------------------
+TOOLTIP:GoblinKingSkullTotemDesc09u4
+"Reveals the nearby shroud and detects stealth. \n Hordes near the totem gain: \n +35% Armor, and earn Experience +25% faster. \n «Armor LEADERSHIP» \n Left click icon then left click on target area"
+END
+//------------------------------------------------------------
 SCRIPT:NoMirrorAllowed
 "This is a mirror match. In 1 second you will be thrown back to the lobby. Bye"
 END
@@ -602,7 +606,7 @@ CONTROLBAR:TooltipEnshroudingMist09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipToggleGFighterLineToBlockFormation09v2
-"Rechercher amélioration porte-étendard à la Caserne pour activer cette capacité. \n +25% d'armure, -30% de vitesse et +33% de résistance aux flèches.\n Perd -5% de dégâts."
+"Rechercher amélioration porte-étendard à la Caserne pour activer cette capacité. \n +25% d'armure, -30% de vitesse et +20% de résistance aux flèches.\n Perd -5% de dégâts."
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipToggleGFighterLineToBlockFormation09v2
@@ -46036,7 +46040,7 @@ CONTROLBAR:Screech
 END
 
 CONTROLBAR:ScreechWitchKing
-"Cri [&V]"
+"Cri [&C]"
 END
 
 CONTROLBAR:HourOfTheWitchKing

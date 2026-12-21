@@ -17,6 +17,10 @@
 
 
 //------------------------------------------------------------
+TOOLTIP:GoblinKingSkullTotemDesc09u4
+"Reveals the nearby shroud and detects stealth. \n Hordes near the totem gain: \n +35% Armor, and earn Experience +25% faster. \n «Armor LEADERSHIP» \n Left click icon then left click on target area"
+END
+//------------------------------------------------------------
 SCRIPT:NoMirrorAllowed
 "This is a mirror match. In 1 second you will be thrown back to the lobby. Bye"
 END
@@ -601,7 +605,7 @@ CONTROLBAR:TooltipEnshroudingMist09v2
 END
 //------------------------------------------------------------
 TOOLTIP:ToolTipToggleGFighterLineToBlockFormation09v2
-"Erforsche Bannerträger-Upgrade in Kasernen, um diese Ausrüstung zu aktivieren. \n +25% Rüstung, -30% Geschwindigkeit und +33 % zusätzliche Resistenz gegen Pfeile. \n Verliert -5% Schaden."
+"Erforsche Bannerträger-Upgrade in Kasernen, um diese Ausrüstung zu aktivieren. \n +25% Rüstung, -30% Geschwindigkeit und +20 % zusätzliche Resistenz gegen Pfeile. \n Verliert -5% Schaden."
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipToggleGFighterLineToBlockFormation09v2
@@ -46041,7 +46045,7 @@ CONTROLBAR:Screech
 END
 
 CONTROLBAR:ScreechWitchKing
-"Kreischen [&V]"
+"Kreischen [&C]"
 END
 
 CONTROLBAR:HourOfTheWitchKing
