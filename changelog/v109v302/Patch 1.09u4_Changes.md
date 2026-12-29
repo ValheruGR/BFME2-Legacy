@@ -51,7 +51,7 @@
 #### Units. Infantry:
 - ß01. GondorSoldier unupgraded armor against PIERCE now takes 135% damage, from 150%. Originally 125%. (+10% improvement)
 - ß01. GondorSoldier unupgraded shield block armor against PIERCE now takes 108% damage, from 100%. Originally 125%. (means the extra bonus is now -20% dmg taken instead of -33.3%)
-- ß12. GondorSoldier now deals 80% against IsengardFurnace, from 78%.
+- ß20. GondorSoldier now deals 82.5% against IsengardFurnace, from 78%. //played with 80% since beta12
 - ß10. GondorArcher Horde: Shroud reveal set to 480 from 400.
 - ß01. GondorRanger speed increased to 52 from 50.
 - ß01. GondorRanger build time increased to 40 seconds from 30.
@@ -64,6 +64,7 @@
 - ß01. ElvenWarriorFromInn health gains per level standarized to +4%, from +10/+5. Total health gains now +42% from +64%.
 - ß12. ElvenWarriorFromInn horde: range now -125 shorter than individual unit range, from -75. (Same formula is applies by every archer horde on this game)
 - ß14. GondorTowerGuard fixed not gaining level 8 speed bonus as horde.
+- ß20. GondorArcher now deals 93% against GoblinArcher, from 100%.
 #### Units. Cavalry:
 - ß01. Knight now take 120%/60% SIEGE damage, from 100%/50%.
 - ß01. Rohirrim now take 120%/70% SIEGE damage, from 100%/60%.
