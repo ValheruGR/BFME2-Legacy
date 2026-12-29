@@ -186,6 +186,7 @@
 - ß14. AxeThrower +35% vs creeps. (wargs, goblins, wights, drakes, warg sentries)
 - ß05. MenOfDale bonus against monsters no longer affect heroes nor flyers. (implies damage against witchking and flyers 100% from 115%).
 - ß10. MenOfDale Horde: Shroud reveal set to 540 from 500.
+- ß20. AxeThrower axe projectile speed increased to match 67% of other archers. (max speed 320 from 250)
 - ß12. Dwarven batallions commandsets standarized to: abilities in the 2nd slot, forgedblade/firearrow in the 3rd, armor in the 4th, banner in the 5th, bombard in the 6th.
 #### Units. Cavalry:
 - ß08. //RemovedThis//- ß05. DwarvenBattleWagon can now be metaimpacted: troll with tree will slightly push them down but the stuning time is just 100ms 
@@ -317,6 +318,9 @@
 - ß11. MordorCorsair FireBomb standard-bombard weapons have now their timers sincronizer, making it slightly harder and unpractical to try glitch-abuse to shoot twice.
 - ß11. MordorCorsair horde firebomb mode not properly shooting as a horde.
 - ß12. Mordor hordes commandsets standarized to: abilities in the 2nd slot, forgedblade/firearrow in the 3rd, armor in the 4th, banner in the 5th, bombard in the 6th.
+- ß20. MordorArcher bow speed increased to match 67% of other archers.  (base 215 from 180, min 160 from 90, max speed 320 from 250)
+- ß20. MordorHaradrimArcher bow speed increased to match other archers. (base 321 from 270, min 241 from 121, max speed 481 from 440)
+- ß20. GoblinArcher bow speed increased to match other archers.
 
 ### Units. Monsters:
 - ß04. MountainTroll punch (radius, arc, taperoff) set to (20, 135º, 100%) from (50, 40º, 80%) respectively. //played with (20, 180º) since beta2
@@ -411,6 +415,7 @@
 - ß07. HalftrollMarauder horde: attack ranks to release 2 from 1. (retarded shit)
 - ß10. HalftrollMarauder Horde: Shroud reveal set to 400 from 300.
 - ß10. HalftrollMarauder splash damage against Cavalry now also includes GoblinSpiderlings!
+- ß20. GoblinArcher bow weapon speed increased to match other archers. (base 321 from 300, min 241 from 121, max speed 481 from 400)
 #### Units. Cavalry:
 - ß07. SpiderRider armor damage taken by SIEGE set to 50% from 30%.
 - ß10. SpiderRider Horde: Shroud reveal set to 400 from 275.
