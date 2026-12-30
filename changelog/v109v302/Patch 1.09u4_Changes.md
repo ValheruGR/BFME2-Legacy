@@ -327,7 +327,7 @@
 
 ### Units. Monsters:
 - ß04. MountainTroll punch (radius, arc, taperoff) set to (20, 135º, 100%) from (50, 40º, 80%) respectively. //played with (20, 180º) since beta2
-- ß04. MountainTroll clubswing (radius and arc) set to (35, 135º) from (60, 80º) respectively. //played with (35, 180º) since beta2
+- ß20. MountainTroll clubswing (radius and arc) set to (38, 135º) from (60, 80º) respectively. //played with (35, 180º) since beta2 //played with (35, 135º) since beta10
 - ß02. MountainTroll autoheal basic/advanced set to 15/25 from 20/30.
 - ß02. MountainTroll now takes 38.5% from crush revenge when trampling pikes, from 35%. (Originally 100%).
 - ß04. MountainTroll health gains are now multiplicative: set to +4% per level, total health at lvl10 is are now 2562 from 2775.
@@ -335,8 +335,8 @@
 - ß04. MountainTroll armor now takes 135% SPECIALIST, from 129%. (Originally 100%)
 - ß10. MountainTroll eat orc reload time increased to 21 seconds from 14 seconds.
 - ß02. DrummerTroll clubswing (damage and taperoff) set to (100, 72%) from (100, 100%) respectively.
-- ß04. DrummerTroll clubswing (radius and arc) set to (30, 135º) from (60, 90º) respectively.  //played with (20, 180º) since beta2
-- ß04. DrummerTroll kick (radius and arc) set to (20, 135º) from (60, 20º) respectively. //played with (35, 180º) since beta2
+- ß20. DrummerTroll clubswing (radius and arc) set to (33, 135º) from (60, 90º) respectively.  //played with (20, 180º) since beta2 //played with (30, 135º) since beta04
+- ß20. DrummerTroll kick (radius and arc) set to (22, 135º) from (60, 20º) respectively. //played with (35, 180º) since beta2 //played with (20, 135º) since beta04
 - ß02. DrummerTroll kick animation not properly locking the clubswing animation, fixed.
 - ß02. DrummerTroll armor now takes 75% poison from 50%. (Originally 25%)
 - ß02. DrummerTroll armor now takes 35% uruk damage from 25%. (damage dealt by orcs and urukhais)
@@ -348,7 +348,7 @@
 - ß04. DrummerTroll kick & clubswing damage set to 120/80 from 100/100 respectively. Portrait damage shows the average of both weapons (100)
 - ß09. DrummerTroll auto heal amount reduced to 30 healthpoints per second, from 40.
 - ß13. DrummerTroll weapons are no longer AoE kind of weapon.
-- ß04. AttackTroll clubswing (radius and arc) set to (35, 135º) from (60, 80º) respectively. //played with (35, 180º) since beta2
+- ß20. AttackTroll clubswing (radius and arc) set to (40, 135º) from (60, 80º) respectively. //played with (35, 180º) since beta2 //played with (35, 135º) since beta4
 - ß01. AttackTroll damage against heroes reduced. (Bonuses of +15%, +30%, +60% reduced to 0%, +5%, +25%).
 - ß01. AttackTroll damage against structures increased to 300 from 250. //Originally 400.
 - ß04. AttackTroll health gains are now multiplicative: set to +3% per level, total health at lvl10 is now 3914 from 4300. //played with 4100 since beta1
@@ -441,7 +441,7 @@
 - ß01. CaveTroll shoulder damage against gondor farm increased to 80% from 67%.
 - ß02. CaveTroll damage is no longer "radial". Now it always hits something with full damage (similar to witwchking or heroes with splash damage)
 - ß04. CaveTroll punch (radius and arc) set to (20, 135º) from (50, 40º) respectively. //played with (20, 180º) since beta2
-- ß04. CaveTroll clubswing (radius and arc) set to (35, 135º) from (60, 80º) respectively.  //played with (35, 180º) since beta2
+- ß20. CaveTroll clubswing (radius and arc) set to (38, 135º) from (60, 80º) respectively.  //played with (35, 180º) since beta2 //played with (35, 135º) since beta4
 - ß02. CaveTroll autoheal basic/advanced set to 22/35 from 27/40.
 - ß04. CaveTroll health gains are now multiplicative: set to +5% per level, total health at lvl10 is are now 3104 from 2975.
 - ß07. CaveTroll goblin throw damage bonus against towers (+300%) now also includes SummonedBarricade and SummonedLoneTowers.
@@ -543,7 +543,9 @@
 - ß10. Pathfinding: Reviewd the shroud reveal range of every horde on the game: enforced this rule: all archers shroud reveal is +150 range than their actual attack weapon. Cavalry is 400. And swordmen are 300-400.
 
 ### Global. Monsters:
-- ß02. All troll creatures attack damage no longer radiate from them, now begins in the attacked area directly. Affects MountainTrolls, CaveTrolls, AttackTrolls, DrummerTrolls. Fixes "invisible damage": if they hit anything, it will damage the target.
+- ß02. All troll creatures attack damage no longer radiate from them, now begins in the attacked area directly. Affects MountainTrolls, CaveTrolls, AttackTrolls, DrummerTrolls. Fixes "invisible damage": if they complete the attack animation, something will be damaged.
+- ß20. All troll HoldAfterFiringDelay has been removed. It was added in patch 1.09's as a lock against hit-reposition-hit onhost glitch, but now it's no longer necesary becuase the weapon is no longer position based. You can now micromanage them properly.
+
 
 ### Global. Spellbook:
 - ß01. Earthquake damage in general increased in the outer area, and increased particulary more against fortress.
