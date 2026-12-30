@@ -184,9 +184,12 @@
 - ß10. AxeThrower attack animation duration increased to match real reload time. // so you can tell when its worth cancel the attack to move.
 - ß12. AxeThrower crush revenge set to 20 SLASH damage from 5 PIERCE. //means they crush-revenge on cavalry like a swordmen, instead of like an archer. except that a normal swordmen crush-revenges 40 SLASH, or 20 in the case of orcs.
 - ß14. AxeThrower +35% vs creeps. (wargs, goblins, wights, drakes, warg sentries)
+- ß20. AxeThrower axe projectile speed increased to match 67% of other archers. (max speed 320 from 250)
+- ß20. AxeThrower leveling up total damage gains reduced to x08 from x10. (total damage at level 10 now 54 from 66)
+- ß20. AxeThrower +25% bonus against ElvenHaldir removed. (deal 100% from 125%).
+
 - ß05. MenOfDale bonus against monsters no longer affect heroes nor flyers. (implies damage against witchking and flyers 100% from 115%).
 - ß10. MenOfDale Horde: Shroud reveal set to 540 from 500.
-- ß20. AxeThrower axe projectile speed increased to match 67% of other archers. (max speed 320 from 250)
 - ß12. Dwarven batallions commandsets standarized to: abilities in the 2nd slot, forgedblade/firearrow in the 3rd, armor in the 4th, banner in the 5th, bombard in the 6th.
 #### Units. Cavalry:
 - ß08. //RemovedThis//- ß05. DwarvenBattleWagon can now be metaimpacted: troll with tree will slightly push them down but the stuning time is just 100ms 
