@@ -30444,7 +30444,7 @@ CONTROLBAR:ToolTipSpecialAbilityDrogothFireball
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlast
-"Requisito: Nivel 3 \n Dispara una onda de choque bajo Drogoth, que causa metadaño a las unidades y heroes enemigos. \n Drogoth gana 50% armadura mientras lleva a cabo la habilidad. \n Haz clic con el botón izquierdo sobre el icono y, a continuación, sobre la zona objetivo."
+"Requisito: Nivel 3 \n Dispara una onda de choque bajo Drogoth, que causa metadaño a las unidades y heroes enemigos. \n Drogoth gana 75% armadura mientras lleva a cabo la habilidad. \n Haz clic con el botón izquierdo sobre el icono y, a continuación, sobre la zona objetivo."
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIncinerate

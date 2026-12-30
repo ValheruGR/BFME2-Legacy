@@ -30439,7 +30439,7 @@ CONTROLBAR:ToolTipSpecialAbilityDrogothFireball
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlast
-"Wymaga 3 poziomu \n Wywoluje pod Drogothem uderzeniowa fale mocy, która zadaje obrazenia pobliskim wrogom i wyrzuca ich w powietrze \n Kliknij lewym przyciskiem na ikonie, a nastepnie na wybranym obszarze"
+"Wymaga 3 poziomu \n Wywoluje pod Drogothem uderzeniowa fale mocy, która zadaje obrazenia pobliskim wrogom i wyrzuca ich w powietrze \n Drogoth gains 75% armor while performing the ability.\n Kliknij lewym przyciskiem na ikonie, a nastepnie na wybranym obszarze"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIncinerate

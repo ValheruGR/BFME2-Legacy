@@ -30438,7 +30438,7 @@ CONTROLBAR:ToolTipSpecialAbilityDrogothFireball
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlast
-"Требуется уровень 3. \n Ударная волна, расходящаяся от Дрогота, причиняет огромный ущерб врагам. \n Щелкните на пиктограмме, затем - на участке местности."
+"Требуется уровень 3. \n Ударная волна, расходящаяся от Дрогота, причиняет огромный ущерб врагам. \n Drogoth gains 75% armor while performing the ability.\n Щелкните на пиктограмме, затем - на участке местности."
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIncinerate

@@ -30442,7 +30442,7 @@ CONTROLBAR:ToolTipSpecialAbilityDrogothFireball
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlast
-"Krever: Nivå 3\nSender en sjokkbølge under Drogoth, som forårsaker metaskade til fiender i nærheten\nVenstreklikk på ikonet, og venstreklikk på valgt område"
+"Krever: Nivå 3\nSender en sjokkbølge under Drogoth, som forårsaker metaskade til fiender i nærheten\n Drogoth gains 75% armor while performing the ability.\nVenstreklikk på ikonet, og venstreklikk på valgt område"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIncinerate

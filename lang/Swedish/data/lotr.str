@@ -30439,7 +30439,7 @@ CONTROLBAR:ToolTipSpecialAbilityDrogothFireball
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlast
-"Kräver grad 3 \nSkapar en chockvåg under Drogoth, gör indirekt skada på fiender \nVänsterklicka på ikonen, vänsterklicka sedan på målområdet"
+"Kräver grad 3 \nSkapar en chockvåg under Drogoth, gör indirekt skada på fiender \n Drogoth gains 75% armor while performing the ability.\nVänsterklicka på ikonen, vänsterklicka sedan på målområdet"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIncinerate

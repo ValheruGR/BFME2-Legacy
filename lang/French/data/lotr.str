@@ -30435,7 +30435,7 @@ CONTROLBAR:ToolTipSpecialAbilityDrogothFireball
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlast
-"Requiert : niveau 3\nEnvoie une onde de choc sous Drogoth qui renverse ennemis proches \nClic gauche sur l'icône puis clic gauche sur la zone cible"
+"Requiert : niveau 3\nEnvoie une onde de choc sous Drogoth qui renverse ennemis proches\n Drogoth gains 75% armor while performing the ability. \nClic gauche sur l'icône puis clic gauche sur la zone cible"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIncinerate

@@ -30436,7 +30436,7 @@ CONTROLBAR:ToolTipSpecialAbilityDrogothFireball
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlast
-"Nodig: niveau 3\nVeroorzaakt een beving onder Drogoth, die vijanden de lucht in slingert \n Drogoth krijgt 50% bepantsering tijdens het uitvoeren van deze vaardigheid.\nKlik met links op het icoontje en daarna met links op het doelgebied"
+"Nodig: niveau 3\nVeroorzaakt een beving onder Drogoth, die vijanden de lucht in slingert \n Drogoth krijgt 75% bepantsering tijdens het uitvoeren van deze vaardigheid.\nKlik met links op het icoontje en daarna met links op het doelgebied"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIncinerate

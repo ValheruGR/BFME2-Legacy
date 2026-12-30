@@ -30440,7 +30440,7 @@ CONTROLBAR:ToolTipSpecialAbilityDrogothFireball
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlast
-"Voraussetzung: Stufe 3 \n Löst unter Drogoth eine Schockwelle aus, die alle Gegner in der näheren Umgebung zurückwirft \n Linksklicke auf das Symbol und anschließend auf das Ziel"
+"Voraussetzung: Stufe 3 \n Löst unter Drogoth eine Schockwelle aus, die alle Gegner in der näheren Umgebung zurückwirft\n Drogoth gains 75% armor while performing the ability. \n Linksklicke auf das Symbol und anschließend auf das Ziel"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIncinerate

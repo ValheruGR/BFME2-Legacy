@@ -30441,7 +30441,7 @@ CONTROLBAR:ToolTipSpecialAbilityDrogothFireball
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlast
-"Richiede livello 3.\nLancia un'onda shock sotto Drogoth, provocando danno da impatto ai nemici vicini.\nClicca con il pulsante sinistro sull'icona, quindi sulla zona bersaglio."
+"Richiede livello 3.\nLancia un'onda shock sotto Drogoth, provocando danno da impatto ai nemici vicini.\n Drogoth gains 75% armor while performing the ability. \nClicca con il pulsante sinistro sull'icona, quindi sulla zona bersaglio."
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIncinerate
