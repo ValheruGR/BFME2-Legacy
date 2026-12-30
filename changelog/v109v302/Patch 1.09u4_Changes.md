@@ -248,6 +248,7 @@
 - ß16. WargRider experience required to level up to 5 increased to 390 from 320. (matching good cav)
 - ß16. WargRider experience required to level up to 10 increased to 770 from 600. (matching good cav)
 - ß19. WargRider now take 120%/60% SIEGE damage, from 100%/50%.
+- ß20. WargRider now deals 80% from 100% against ElvenMallorn.
 
 ### Units. Berserker:
 - ß01. Berserker radius of damage is no longer penaltied to 15 against dwarven infantry. Now cause damage in 20 radius. (Originally 15 against everything)
@@ -289,6 +290,7 @@
 - ß19. Saruman buildtime increased to 65 from 60.
 #### Heroes. Sharku:
 - ß01. Sharku respawn time increased to 50 from 45.
+- ß20. Sharku leadership deceleration bonus reduced to -25% from -50%. (0% means no deceleration, like theodens Glorious Charge)
 #### Heroes. Wormtonge:
 - ß01. Wormtonge respawn time reduced to 50 from 55.
 

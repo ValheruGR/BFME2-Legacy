@@ -423,7 +423,7 @@ CONTROLBAR:TooltipCrebain09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipGBloodHunt09v2
-"Gereken Seviye: 3 \n Sharku'nun yakýnýndaki süvariler þunlarý kazanýr: \n +%25 Hasar, +%25 Zýrh, \n +%50 daha hýzlý Deneyim kazanýr, \n ve ezerken -%50 Yavaþlama kazanýr. \n Pasif Yetenek"
+"Gereken Seviye: 3 \n Sharku'nun yakýnýndaki süvariler þunlarý kazanýr: \n +%25 Hasar, +%25 Zýrh, \n +%50 daha hýzlý Deneyim kazanýr, \n ve ezerken -%25 Yavaþlama kazanýr. \n Pasif Yetenek"
 END
 CONTROLBAR:ToolTipSpecialAbilityDwarvenGuardianChargeAttack09v2
 "Gereken Seviye: 2 \n Muhafýzlara düþmana saldýrmalarýný emredin \n Muhafýzlar +%25 Hýz ve +%25 Zýrh kazanýr. \n Meta etkisine neden olur. \n Simgeye sol týklayýn, ardýndan hedefe sol týklayýn"

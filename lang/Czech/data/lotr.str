@@ -423,7 +423,7 @@ CONTROLBAR:TooltipCrebain09v2
 END
 //------------------------------------------------------------
 CONTROLBAR:ToolTipGBloodHunt09v2
-"Vyžaduje 3. úroveò. \n Nearby allied cavalry gain +25% Damage, +25% Armor and gain experience 50% faster\n Halves the deceleration rate of friendly cavalry \n «HighTierHero BUFF» \n Pasivní schopnost."
+"Requires Level 3 \n Cavalry near Sharku gain: \n +25% Damage, +25% Armor, \n earn Experience +50% faster, \n and -25% Deceleration when crushing. \n «HighTierHero BUFF» \n Passive ability"
 END
 CONTROLBAR:ToolTipSpecialAbilityDwarvenGuardianChargeAttack09v2
 "Vyžaduje 2. úroveò. \n Order Guardians to charge the enemy \n Guardians gain +25% Speed and +25% Armor. \n Causes meta impact \n «Armor LEADERSHIP»  \n Levým tlaèítkem myši klikni na ikonu a poté na cíl."
