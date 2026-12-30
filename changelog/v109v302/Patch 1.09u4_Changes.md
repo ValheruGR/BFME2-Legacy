@@ -51,7 +51,7 @@
 #### Units. Infantry:
 - ß01. GondorSoldier unupgraded armor against PIERCE now takes 135% damage, from 150%. Originally 125%. (+10% improvement)
 - ß01. GondorSoldier unupgraded shield block armor against PIERCE now takes 108% damage, from 100%. Originally 125%. (means the extra bonus is now -20% dmg taken instead of -33.3%)
-- ß20. GondorSoldier now deals 82.5% against IsengardFurnace, from 78%. //played with 80% since beta12
+- ß12. GondorSoldier now deals 80% against IsengardFurnace, from 78%.
 - ß10. GondorArcher Horde: Shroud reveal set to 480 from 400.
 - ß01. GondorRanger speed increased to 52 from 50.
 - ß01. GondorRanger build time increased to 40 seconds from 30.
