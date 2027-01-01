@@ -1,7 +1,10 @@
-//------------------------------------------------------------------------------------------------------;;
-;;----------------------------------BFME2 1.09u4 from 1.09v3.1 Changelog -----------------------------;;
-//------------------------------------------------------------------------------------------------------;;
+# The Lord of the Rings: Battle for Middle-Earth II
 
+* Patch 1.09 — Version 4 - Changelog
+* Release date: 01-01-2027
+* Final Build: ß21
+
+```
 //......................................................................................................//
 //............................................          ....  ..........................................//
 //...............................         ..',,;;:;;;:::ccc:;;;,''......................................//
@@ -33,14 +36,7 @@
 //.........,,'......................'................. ..':odol,.,'.....................................//
 //.....................................................  ....''','......................................//
 //......................................................................................................//
-
-
-
-# The Lord of the Rings: Battle for Middle-Earth II
-
-* Patch 1.09 — Version 4 - Changelog
-* Release date: ---
-* Final Build: ---
+```
 
 
 ---
@@ -103,7 +99,6 @@
 - ß10. Summon Dunedains spawn area dispersation 320 from 300.
 - ß10. Summon Dunedains reload time 120 from 100.
 - ß13. MenWood radius increased to 260 from 250 (matching ElvenWood). 
-- ß18. //RemovedThis//- ß16. MenWood leadership set to Armor Buff, from Armor Leadership. (Means it cant be canceled by basic debuff)
 
 
 ---
@@ -169,7 +164,6 @@
 
 ### Elves. Spellbook:
 - ß01. Spellbook flood damage against machines(including Grond) increased to 150% from 100%.
-- ß18. //RemovedThis//- ß16. ElvenWood leadership set to Armor Buff from Unique Buff. 
 
 
 ---
@@ -192,7 +186,6 @@
 - ß10. MenOfDale Horde: Shroud reveal set to 540 from 500.
 - ß12. Dwarven batallions commandsets standarized to: abilities in the 2nd slot, forgedblade/firearrow in the 3rd, armor in the 4th, banner in the 5th, bombard in the 6th.
 #### Units. Cavalry:
-- ß08. //RemovedThis//- ß05. DwarvenBattleWagon can now be metaimpacted: troll with tree will slightly push them down but the stuning time is just 100ms 
 - ß08. DwarvenBattleWagon armor now takes 24% SLASH/URUk from 20%. Get heavyarmor if u wanna tank swords.
 
 #### Units. Machines:
@@ -218,11 +211,6 @@
 
 ### Dwarves. Spellbook:
 - ß10. DwarvenRiches can now be used on sumnmoned undermines. //have fun buffing a farm making 9 money with no level up. Regards, bambi.
-- ß12. //RemovedThis//- ß10. DwarvenUndermine completly overhauled. 
-- ß12. //RemovedThis//- ß10. DwarvenUndermine can no longer be casted in fog of war, but it can be casted by a enemy fortress.
-- ß12. //RemovedThis//- ß10. DwarvenUndermine summoning now deals 750 SIEGE damage max with 40% taperoff in 75 radius, from 230 SPECIALIST damage with 50% taperoff in 100 radius.
-- ß12. //RemovedThis//- ß10. DwarvenUndermine reload time now 360 from 270.
-- ß12. //RemovedThis//- ß11. DwarvenUndermine summoning damage radius set to 100. //played with radius75 in beta10
 - ß12. DwarvenUndermine cast now slows downs the units in the cast area for 3 seconds, then a explosion occurs with FX, spawning the actual undermine. //Played with 2 seconds since beta10, it was pretty impossible to dodge given the slow down.
 - ß12. DwarvenUndermine can now be summoned slightly closer to enemy fortress. Min distance set to 550 from 600.
 - ß19. DwarvenUndermine max/min damage set to 460/125, from 230/125. //played with 460/125 since beta2
@@ -238,13 +226,11 @@
 ### Isengard. Units:
 ### Units. Infantry:
 - ß01. IsengardPikeman damage agaisst cavetrolls reduced to 95% from 100%
-- ß07. //RemovedThis//- ß06. IsengardCrossbow reload time increased to 2600ms from 2300ms. //tested with 2500 untill beta2. //tested with 2800 with lau in beta1. //tested with 2600ms since beta03
 - ß07. IsengardCrossbow preattackdelay increased to 820 from 400. (reloadtime kept as 2300) //with this value, crossbows shot while moving like before the fix but in 1v1 they remain the same.
 - ß05. IsengardCrossbow damage against CaveTroll decreased to 90% from 95.7%.
 - ß10. IsengardCrossbow: Shroud reveal set to 470 from 500.
 - ß12. IsengardCrossbow horde: range now -125 shorter than individual crossbow range, from -100. (Same formula is applied by every archer horde on this game)
 ### Units. WargRider:
-- ß12. //RemovedThis// - ß01. WargRider armor against POISON now takes 120%/75% from 110%/75%.
 - ß13. WargRider damage standard/forgedblade set to 63/115 from 63/125.
 - ß16. WargRider experience required to level up to 3 increased to 180 from 145. (matching good cav)
 - ß16. WargRider experience required to level up to 5 increased to 390 from 320. (matching good cav)
@@ -382,7 +368,6 @@
 - ß04. Fellbeast armor now takes 80% STRUCTURAL, from 100%.
 #### Heroes. WitchKing:
 - ß01. WitchKing MorgulBlade start ability range increased to 25 from 15. //just like sharku man eater.
-- ß10. //RemovedThis//. - ß04. WitchKing war mace knockback radius slightly reduced to physically match the damage in area. (knockback should always be slightly smaller than damage radius). 
 - ß10. WitchKing war mace first radius improvement moved to level 4, from 5.
 - ß10. WitchKing Screech ability moved to level 5, from 4.
 - ß10. WitchKing war mace radius at level 1/4/8 set to 37/41/45, from 35/40/40.
@@ -417,7 +402,6 @@
 - ß01. HalftrollMarauder damage against battlewagons increased to 85% from 75%.
 - ß01. HalftrollMarauder banner carrier hp increased to 360 from 240. (Originally 120)
 - ß01. HalftrollMarauder unupgraded/upgraded armor against SPECIALIST improved to 120%/60% from 130%/65%. (Originally 175%/130%)
-- ß07. //RemovedThis// - ß05. HalftrollMarauder preattackdelay reduced to 500ms from 600ms. Animation randomly speeded up between 1x and 1.5x.
 - ß07. HalftrollMarauder horde: attack ranks to release 2 from 1. (retarded shit)
 - ß10. HalftrollMarauder Horde: Shroud reveal set to 400 from 300.
 - ß10. HalftrollMarauder splash damage against Cavalry now also includes GoblinSpiderlings!
@@ -431,7 +415,6 @@
 #### Units. Spiderling:
 - ß10. GoblinSpiderling damage against GoblinMineShaft increased to 60% from 50%.
 - ß19. GoblinSpiderling armor now takes 120% SIEGE from 100%.
-- ß12. //RemovedThis// - ß10. GoblinSpiderling damage against Mallorn increased to 80% from 75%.
 
 #### Units. Monsters:
 - ß09. GoblinFireDrake locomotor reworked with the intention to make it more organic looking and also fixing drake getting stuck to 0% speed when decelerated.
@@ -465,7 +448,6 @@
 - ß01. GoblinKing Scorpion now uses the ResilientHeroArmorMounted armor (used by MountedGandalf, MoS, DainPig, ThrandElk, etc)
 - ß09. GoblinKing Scorpion crush revenge damage taken now 88.8% from 77.7%. //played with 100% since beta01
 - ß01. GoblinKing Scorpion crush knockback reduced (he now crushes them like shelob, instead of trampling like a heavy charger horse)
-- ß09. //RemovedThis// - ß03. GoblinKing Scorpion can now walk backward (like battlewagons).
 - ß03. GoblinKing shock standing time set to 2600ms from 3382 (the time he takes to wake up from the floor when knockbck)
 - ß09. GoblinKing Scorpion locomotor reworked with the intention to make it more organic looking. //removed the backward movement
 - ß14. GoblinKing stinger is now castable only on heroes and monsters (because it's annoying to waste it on infantry)
@@ -479,11 +461,9 @@
 - ß01. Shelob armor against heroes now takes 57% damage from 55%:
 - ß14. Shelob armor against pikes improved to 55% from 57%.
 - ß01. Shelob minimum speed for crushing set to 65% from 75%
-- ß04. //RemovedThis//- ß01. Shelob base damage increased to 300 from 270. //Consider she has a taperoff of 65%
 - ß01. Shelob PoisonedStinger start ability range increased to 25 from 15. //just like sharku man eater.
 - ß01. Shelob PoisonedStinger paralyze duration reduced to 5500 from 6000 ms. //Slow down remains being 15 secs.
 - ß01. Shelob PoisonedStinger reload time now 90 secs from 80.
-- ß09. //RemovedThis//- - ß03. Shelob locomotor: turntime reduced to 1500ms from 2000ms. Aceleration and braking softened to avoid glitchy turns.
 - ß09. Shelob locomotor locomotor reworked completly with the intention to make it more organic looking.
 - ß14. Shelob stinger is now castable only on heroes and monsters (because it's annoying to waste it on infantry)
 
@@ -511,19 +491,13 @@
 
 ## Global:
 ### Global. LeadershipSystem:
-- ß18. //RemovedThis//- ß16. Armor Buff (25% armor 25% experience) now provides 30% armor 30% experience. (Men Wood, Elven Wood, Men Statue)
 - ß16. Crebain/Bats health increased to 2000 from 1500.
 - ß16. Crebain/Bats armor now takes 150% HERO_RANGED from 200%.
 
 ### Global. Other:
 - ß17. Renamed the version to "Update 4". From now we gonna keep this convention, no more decimals. Just consecutive updates 5,6,7,8,9,11, etc. Renames filenames and ensured patch is read after cheat files.
 - ß14. Commandpoints standarized to 1000 in any map size. 
-- ß18. //RemovedThis//- ß15. Added a No Mirror option, which immediatly takes the players back to the lobby.
-- ß18. //RemovedThis//- ß15. Added a Random Team option in the game menu.
 - ß15. LumberMills can no longer set rally points.
-- ß18. //RemovedThis//- ß15. 2X mode no longer provides 2000 maximum commandpoints.
-- ß18. //RemovedThis//- ß16. 1/3X mode no longer provides 330 maximum commandpoints.
-- ß18. //RemovedThis//- ß16. 1/2X mode no longer provides 500 maximum commandpoints.
 - ß07. Signalfire heal respawn percent per second set to 0.35% from 1% (Originally 3%).
 - ß19. Added ranged damage tooltips for barricades and tower expansions.
 
@@ -568,10 +542,8 @@
 - ß06. Wyrm summoning knockback radius reduced to 50 from 65. 
 - ß06. TomBombadil punch now deals 200% against artillery machines, from 150%. Originally 100%, consider he deals MAGIC and CRUSH dmg.
 - ß06. TomBombadil punch now deals 275% against BattleWagons, from 220%. Originally 100%, consider he deals MAGIC and CRUSH dmg.
-- ß18. //RemovedThis//- ß16. TomBombadil leadership set to Damage Buff from Armor Buff.
 - ß16. TomBombadil health reduced to 5500 from 6000.
 - ß13. TaintLand radius increased to 260 from 250 (matching ElvenWood). Shroud Reveal radius now properly matches the actual size (260 from 175).
-- ß18. //RemovedThis//- ß16. TaintLand leadership set to Armor Buff, from Armor Leadership. (Means it cant be canceled by basic debuff)
 
 ### Global. Maps:
 - ß14. Umbar: Fixed the zoomo at noones request. lol
@@ -586,6 +558,7 @@
 - ß12. Removed "Pelennor Fields" map from RotWk.
 - ß12. Added "Pelennor Fields II" map from RotWk, slightly reworked to match bfme2 expectatives.
 - ß12. Added "River Nimrodel" map from AndyBrandy.
+- ß21. Updated "Ford of Bruinen II". The center is now slightly closer, separating the top right side of the map from the left bottom side.
 
 ### Global. Scaling System:
 - **Scaling System**  
