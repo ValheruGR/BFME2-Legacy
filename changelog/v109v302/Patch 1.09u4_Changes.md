@@ -213,6 +213,8 @@
 - ß01. DwarvenFortress catapult buildcost reduced to 650 from 700.
 - ß10. DwarvenMightyCatapult (Fortress and Citadel): turn rotation time reduced to 5000ms from 10000ms.
 - ß12. DwarvenMightyCatapult (Fortress and Citadel): fixed weapon not shooting when casted very close to the minimum range.
+- ß21. DwarvenForgeWorks health level 1/2/3 set to 3500/5000/7000 from 3000/4500/7000. //GuerrillaAutism// 
+- ß21. DwarvenArcheryRange health level 1/2/3 set to 4500/6000/7000 from 5000/6500/7500. // Because the building looks like wood instead of stone. Regards, //GuerrillaAutism//.
 
 ### Dwarves. Spellbook:
 - ß10. DwarvenRiches can now be used on sumnmoned undermines. //have fun buffing a farm making 9 money with no level up. Regards, bambi.
