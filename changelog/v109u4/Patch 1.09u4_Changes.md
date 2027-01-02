@@ -495,6 +495,8 @@
 - ß16. Crebain/Bats armor now takes 150% HERO_RANGED from 200%.
 
 ### Global. Other:
+
+- ß20. Engine: the patch version name is now attached to the engine. The ingame options menu now displays the full name of the version and it's now completly independing of manual patch label translations.
 - ß17. Renamed the version to "Update 4". From now we gonna keep this convention, no more decimals. Just consecutive updates 5,6,7,8,9,11, etc. Renames filenames and ensured patch is read after cheat files.
 - ß14. Commandpoints standarized to 1000 in any map size. 
 - ß15. LumberMills can no longer set rally points.
